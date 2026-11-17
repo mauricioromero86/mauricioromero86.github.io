@@ -381,7 +381,7 @@ We evaluate a randomized dropout prevention program across 4,000 schools in Guat
 [Abstract](#abs-19){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="abs-19" aria-expanded="false"} [BibTeX](#bib-19){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="bib-19" aria-expanded="false"}
 :::
 
-with [Abhijeet Singh](https://sites.google.com/site/abhijeetsingh1/) · Conditionally accepted, **Review of Economic Studies**
+with [Abhijeet Singh](https://sites.google.com/site/abhijeetsingh1/) · Accepted, **Review of Economic Studies**
 
 [Working Paper](/pdfs/papers/CG_RTE_Draft.pdf) · [RISE Working Paper](https://riseprogramme.org/publications/incidence-affirmative-action-evidence-quotas-private-schools-india) · [Earlier online appendix (2024)](/pdfs/papers/CG_Preference_Tables.pdf) · [Markdown](/pdfs/papers/CG_RTE_Draft.pdf.md)
 
@@ -394,7 +394,7 @@ The incidence of redistributive policies is central to whether they meet their s
 @unpublished{singh_romero_affirmative,
   title={The benefit incidence of school vouchers: Evidence from private schools in India},
   author={Romero, Mauricio and Singh, Abhijeet},
-  note={Conditionally accepted, Review of Economic Studies}
+  note={Accepted, Review of Economic Studies}
 }
 ```
 :::
