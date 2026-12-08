@@ -1,7 +1,7 @@
 ---
 title: "Research"
 description: "Publications and working papers by Mauricio Romero in development, education, and public economics."
-date-modified: 2026-10-27
+date-modified: 2026-12-08
 include-in-header: _includes/research-jsonld.html
 toc: true
 toc-location: right
@@ -519,6 +519,33 @@ with [Erin Litzow](https://sites.google.com/site/erinlitzow/home), [Bianca Cecat
   title={Toxic recycling: The cost of used lead-acid battery processing in Mexico},
   author={Litzow, Erin and Cecato, Bianca and Romero, Mauricio and Zarate-Barrera, Tatiana},
   note={Working paper (reject and resubmit, Review of Economics and Statistics)}
+}
+```
+:::
+
+::: {.paper-head}
+### [Full Recovery from COVID-19 Pandemic Learning Loss: Evidence from India](https://www.adb.org/adbi/publications/full-recovery-from-covid-19-pandemic-learning-loss-evidence-from-india)
+
+[BibTeX](#bib-full-recovery){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="bib-full-recovery" aria-expanded="false"}
+:::
+
+with [Abhijeet Singh](https://sites.google.com/site/abhijeetsingh1/) and [Karthik Muralidharan](https://econweb.ucsd.edu/~kamurali/) · **ADBI Working Paper No. 1536**, 2026
+
+[Working Paper](https://www.adb.org/adbi/publications/full-recovery-from-covid-19-pandemic-learning-loss-evidence-from-india) · [PDF](/pdfs/papers/adbi-wp1536.pdf) · [Markdown](/pdfs/papers/adbi-wp1536.pdf.md)
+
+::: {#bib-full-recovery .collapse .paper-panel}
+```bibtex
+@techreport{singh2026fullrecovery,
+  title={Full Recovery from {COVID-19} Pandemic Learning Loss: Evidence from India},
+  author={Singh, Abhijeet and Romero, Mauricio and Muralidharan, Karthik},
+  institution={Asian Development Bank Institute},
+  type={ADBI Working Paper},
+  number={1536},
+  address={Tokyo},
+  month={apr},
+  year={2026},
+  doi={10.56506/GAWH7254},
+  url={https://www.adb.org/adbi/publications/full-recovery-from-covid-19-pandemic-learning-loss-evidence-from-india}
 }
 ```
 :::
