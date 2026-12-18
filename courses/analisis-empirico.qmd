@@ -12,7 +12,7 @@ aliases:
 
 ## Spring 2027
 
-- [Syllabus (PDF)](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/teaching-archive/AnalisisEmpirico_202701_Syllabus_202701.pdf)
+- [Syllabus (PDF)](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/teaching-archive/AnalisisEmpirico_202701_Syllabus_202701_v2.pdf)
 
 ## Fall 2026
 
