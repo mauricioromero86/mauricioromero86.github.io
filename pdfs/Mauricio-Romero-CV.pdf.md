@@ -96,6 +96,7 @@ Research Affiliate, IZA — Institute of Labor Economics
 
 “[Toxic Recycling: The Cost of Used Lead-Acid Battery Processing in Mexico](https://github.com/ErinLitzow/MyFiles/blob/3b9ae0b96b478b61aff952943ab6f80a0a4513d2/JMP_Litzow.pdf)” Joint with Erin Litzow, Bianca Cecato, and Tatiana Zarate-Barrera. **Reject and resubmit at the Review of Economics and Statistics**
 “[Full Recovery from COVID-19 Pandemic Learning Loss: Evidence from India](https://www.adb.org/adbi/publications/full-recovery-from-covid-19-pandemic-learning-loss-evidence-from-india)”. Joint with Abhijeet Singh and Karthik Muralidharan. **ADBI Working Paper No. 1536**, 2026.
+“[Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions](https://www.nber.org/papers/w36121)”. Joint with Carla Coccia, Eric V. Edmonds, and Martina Jakob. **NBER Working Paper No. 36121**, 2026. [\[Registry\]](https://www.socialscienceregistry.org/trials/13889)
 
 ## RESEARCH IN PROGRESS
 
@@ -106,7 +107,6 @@ Research Affiliate, IZA — Institute of Labor Economics
 “[How much do we gain from personalization? Experimental evidence from Peru](https://www.socialscienceregistry.org/trials/12190)”. Joint with Raphaelle Aulagnon, Julian Cristia, Nicolas Bottan, and Jose Luis Montiel.
 “[Air filters and student learning: Experimental evidence from Colombia](https://www.socialscienceregistry.org/trials/9881)”. Joint with Santiago Saavedra and Michael Kremer.
 “[Mitigating learning losses during school closures by bridging the digital divide: Experimental evidence from India](https://www.socialscienceregistry.org/trials/9722)”. Joint with Abhijeet Singh and Karthik Muralidharan.
-“[Preventing dropout using mentors and information: Experimental evidence from Guatemala](https://www.socialscienceregistry.org/trials/13889)”. Joint with Martina Jakob, Carla Coccia and Eric Edmonds.
 “[Targeted instruction with teachers: Experimental evidence from El Salvador](https://www.socialscienceregistry.org/trials/15053)”. Joint with Martina Jakob and Carla Coccia.
 
 ## RESTING PAPERS
