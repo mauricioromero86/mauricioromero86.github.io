@@ -1,7 +1,7 @@
 ---
 title: "Research"
 description: "Publications and working papers by Mauricio Romero in development, education, and public economics."
-date-modified: 2026-12-08
+date-modified: 2026-12-18
 include-in-header: _includes/research-jsonld.html
 toc: true
 toc-location: right
@@ -550,6 +550,32 @@ with [Abhijeet Singh](https://sites.google.com/site/abhijeetsingh1/) and [Karthi
 ```
 :::
 
+::: {.paper-head}
+### [Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions](https://www.nber.org/papers/w36121)
+
+[BibTeX](#bib-beyond-beliefs){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="bib-beyond-beliefs" aria-expanded="false"}
+:::
+
+with [Carla Coccia](https://www.vwi.unibe.ch/about_us/people/coccia_carla/index_eng.html), [Eric V. Edmonds](https://sites.dartmouth.edu/eedmonds/), and [Martina Jakob](https://www.martinajakob.net/) · **NBER Working Paper No. 36121**, 2026
+
+[Working Paper](https://www.nber.org/papers/w36121) · [AEA RCT registration](https://www.socialscienceregistry.org/trials/13889)
+
+::: {#bib-beyond-beliefs .collapse .paper-panel}
+```bibtex
+@techreport{coccia2026beyond,
+  title={Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions},
+  author={Coccia, Carla and Edmonds, Eric V. and Jakob, Martina and Romero, Mauricio},
+  institution={National Bureau of Economic Research},
+  type={NBER Working Paper},
+  number={36121},
+  month={dec},
+  year={2026},
+  doi={10.3386/w36121},
+  url={https://www.nber.org/papers/w36121}
+}
+```
+:::
+
 ## Work in progress
 
 - The long-term effects of admission to an elite high school *(with [Enrique Seira](http://www.enriqueseira.com/) and [Rafael de Hoyos](https://scholar.google.com/citations?user=-pavGw8AAAAJ&hl=en))*
@@ -559,7 +585,6 @@ with [Abhijeet Singh](https://sites.google.com/site/abhijeetsingh1/) and [Karthi
 - [How much do we gain from personalization? Experimental evidence from Peru](https://www.socialscienceregistry.org/trials/12190) *(with [Raphaelle Aulagnon](https://sites.google.com/essec.edu/raphalleaulagnon/), [Julian Cristia](https://www.iadb.org/es/recursos-de-conocimiento/investigacion-en-el-bid/investigadores/julian-cristia), [Nicolas Bottan](https://www.nicolasbottan.com/), and [Jose Luis Montiel](https://joseluismontielolea.com/))*
 - [Air filters and student learning: Experimental evidence from Colombia](https://www.socialscienceregistry.org/trials/9881) *(with [Santiago Saavedra](https://sites.google.com/view/santiago-saavedra) and [Michael Kremer](https://michaelkremer.economics.uchicago.edu/))*
 - [Mitigating learning losses during school closures by bridging the digital divide: Experimental evidence from India](https://www.socialscienceregistry.org/trials/9722) *(with [Abhijeet Singh](https://sites.google.com/site/abhijeetsingh1/) and [Karthik Muralidharan](https://econweb.ucsd.edu/~kamurali/))*
-- [Preventing dropout using mentors and information: Experimental evidence from Guatemala](https://www.socialscienceregistry.org/trials/13889) *(with [Martina Jakob](https://www.martinajakob.net/), [Carla Coccia](https://www.vwi.unibe.ch/about_us/people/coccia_carla/index_eng.html), and [Eric Edmonds](https://sites.dartmouth.edu/eedmonds/))*
 - [Targeted instruction with teachers: Experimental evidence from El Salvador](https://www.socialscienceregistry.org/trials/15053) *(with [Martina Jakob](https://www.martinajakob.net/) and [Carla Coccia](https://www.vwi.unibe.ch/about_us/people/coccia_carla/index_eng.html))*
 
 ## Policy and popular writing
