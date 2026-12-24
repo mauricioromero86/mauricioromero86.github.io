@@ -1,13 +1,21 @@
 ---
-title: "PSL Final"
-document_type: "superseded-draft"
-parent_paper: "Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years"
-parent_pdf_url: "https://mauricio-romero.com/pdfs/papers/PSL_Endline_Short.pdf"
+title: "Outsourcing Education: Experimental Evidence from Liberia"
+document_type: "accepted-manuscript"
+version_of: "Outsourcing Education: Experimental Evidence from Liberia (American Economic Review 110(2), 2020)"
+doi: "10.1257/aer.20181478"
+parent_pdf_url: "https://mauricio-romero.com/pdfs/papers/aer.20181478.pdf"
 pdf_url: "https://mauricio-romero.com/pdfs/papers/PSL_Final.pdf"
 canonical_url: "https://mauricio-romero.com/pdfs/papers/PSL_Final.pdf.md"
 source: pdfs/papers (non-primary document)
-note: "SUPERSEDED DRAFT - an old version of \"Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years\". The current version is https://mauricio-romero.com/pdfs/papers/PSL_Endline_Short.pdf; cite and rely on that version, not this one. Generated for LLMs."
+note: >-
+  Accepted manuscript of the paper published in the American Economic Review, 110(2), 364-400. Please cite the published version: https://doi.org/10.1257/aer.20181478. Machine-readable Markdown version of the paper, generated for LLMs. Converted automatically; conversion errors are possible, and the PDF is authoritative and holds the figures.
 ---
+
+# Outsourcing Education: Experimental Evidence from Liberia
+
+Mauricio Romero, Justin Sandefur, Wayne Aaron Sandholtz
+
+> This is the author accepted manuscript of Mauricio Romero, Justin Sandefur and Wayne Aaron Sandholtz (2020), "Outsourcing Education: Experimental Evidence from Liberia," American Economic Review, 110(2), 364–400. Copyright American Economic Association; reproduced with permission of the American Economic Review. The version of record is available at: https://doi.org/10.1257/aer.20181478
 
 # Outsourcing Education: Experimental Evidence from Liberia
 

@@ -9,8 +9,14 @@ pdf_url: "https://mauricio-romero.com/pdfs/papers/RomeroSaavedra_CommunalLands.p
 canonical_url: "https://mauricio-romero.com/pdfs/papers/RomeroSaavedra_CommunalLands.pdf.md"
 source: research.qmd
 note: >-
-  Machine-readable Markdown version of the paper, generated for LLMs.
+  Machine-readable Markdown version of the paper, generated for LLMs. Converted automatically; conversion errors are possible, and the PDF is authoritative and holds the figures.
 ---
+
+# Communal Property Rights and Deforestation
+
+Mauricio Romero, Santiago Saavedra
+
+> This is an Accepted Manuscript version of the following article, accepted for publication in The Journal of Development Studies. Mauricio Romero and Santiago Saavedra (2021), "Communal Property Rights and Deforestation," The Journal of Development Studies, 57(6), 1038–1052. https://doi.org/10.1080/00220388.2020.1817394. It is deposited under the terms of the Creative Commons Attribution-NonCommercial License (http://creativecommons.org/licenses/by-nc/4.0/), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited.
 
 # Communal Property Rights and Deforestation
 
@@ -172,7 +178,7 @@ Finally, Table 2 also presents forest coverage in the land just outside and just
 |                                          | (21.72) | (20.15) | (0.23)                | (0.28)        |
 | Distance to nearest road (km)            | 24.09   | 24.78   | 0.69***               | 0.12          |
 |                                          | (21.01) | (21.35) | (0.21)                | (0.12)        |
-| Distance to nearest river (m)            | 5.49    | 0.99    | -4.50* <sup>*</sup> * | -0.81         |
+| Distance to nearest river (m)            | 5.49    | 0.99    | -4.50*** | -0.81         |
 | , ,                                      | (48.55) | (20.12) | (1.35)                | (1.22)        |
 | Slope (%)                                | 0.92    | 0.91    | -0.01                 | -0.01         |
 | 1                                        | (1.66)  | (1.64)  | (0.01)                | (0.02)        |
