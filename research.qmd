@@ -81,9 +81,9 @@ Almost a third of the world's forest area is communally managed. In principle, t
 
 ::: {#bib-3 .collapse .paper-panel}
 ```bibtex
-@article{saavedra2021communal,
+@article{romero2021communal,
   title={Communal property rights and deforestation},
-  author={Saavedra, Santiago and Romero, Mauricio},
+  author={Romero, Mauricio and Saavedra, Santiago},
   journal={The Journal of Development Studies},
   volume={57}, number={6}, pages={1038--1052}, year={2021},
   doi={10.1080/00220388.2020.1817394}
@@ -133,9 +133,9 @@ We use a large-scale randomized experiment (across 1,198 public primary schools 
 
 ::: {#bib-5 .collapse .paper-panel}
 ```bibtex
-@article{deHoyos2022direct,
+@article{romero2022direct,
   title={Direct vs indirect management training: Experimental evidence from schools in Mexico},
-  author={de Hoyos, Rafael and Bedoya, Juan and Romero, Mauricio and Silveyra, Marcela and Yanez-Pagans, Monica},
+  author={Romero, Mauricio and Bedoya, Juan and Yanez-Pagans, Monica and Silveyra, Marcela and de Hoyos, Rafael},
   journal={Journal of Development Economics},
   volume={154}, pages={102779}, year={2022},
   doi={10.1016/j.jdeveco.2021.102779}
@@ -159,11 +159,11 @@ Interventions that tailor teaching to students' learning levels are among the mo
 
 ::: {#bib-6 .collapse .paper-panel}
 ```bibtex
-@article{chen2022crossage,
+@article{romero2022crossage,
   title={Cross-age tutoring: Experimental evidence from Kenya},
-  author={Chen, Lisa and Magari, Noriko and Romero, Mauricio},
+  author={Romero, Mauricio and Chen, Lisa and Magari, Noriko},
   journal={Economic Development and Cultural Change},
-  volume={70}, number={3}, pages={1145--1175}, year={2022},
+  volume={70}, number={3}, pages={1133--1157}, year={2022},
   doi={10.1086/713940}
 }
 ```
@@ -215,7 +215,7 @@ We use a nationally representative field experiment in Tanzania to compare two t
   title={Designing effective teacher performance pay programs: Experimental evidence from Tanzania},
   author={Mbiti, Isaac and Romero, Mauricio and Schipper, Youdi},
   journal={The Economic Journal},
-  volume={133}, number={653}, pages={1923--1955}, year={2023},
+  volume={133}, number={653}, pages={1968--2000}, year={2023},
   doi={10.1093/ej/uead010}
 }
 ```
@@ -263,11 +263,11 @@ We use a randomized experiment (across 200 public primary schools in Puebla, Mex
 
 ::: {#bib-10 .collapse .paper-panel}
 ```bibtex
-@article{bedoya2024effect,
+@article{romero2024effect,
   title={The effect of school grants on test scores: Experimental evidence from Mexico},
-  author={Bedoya, Juan and de Hoyos, Rafael and Romero, Mauricio and Silveyra, Marcela and Yanez-Pagans, Monica},
+  author={Romero, Mauricio and Bedoya, Juan and Yanez-Pagans, Monica and Silveyra, Marcela and de Hoyos, Rafael},
   journal={Economica},
-  volume={91}, number={363}, pages={1010--1036}, year={2024},
+  volume={91}, number={363}, pages={980--995}, year={2024},
   doi={10.1111/ecca.12523}
 }
 ```
@@ -293,7 +293,7 @@ Factorial designs are widely used to study multiple treatments in one experiment
   title={Factorial designs, model selection, and (incorrect) inference in randomized experiments},
   author={Muralidharan, Karthik and Romero, Mauricio and Wuthrich, Kaspar},
   journal={The Review of Economics and Statistics},
-  volume={107}, number={3}, pages={597--613}, year={2025},
+  volume={107}, number={3}, pages={589--604}, year={2025},
   doi={10.1162/rest_a_01317}
 }
 ```
@@ -367,10 +367,11 @@ We evaluate a randomized dropout prevention program across 4,000 schools in Guat
 
 ::: {#bib-14 .collapse .paper-panel}
 ```bibtex
-@article{adelman2024preventing,
+@article{adelman2025preventing,
   title={Preventing school dropout at scale: Experimental evidence from Guatemala},
   author={Adelman, Melissa and Haimovich, Francisco and Romero, Mauricio and Vazquez, Emmanuel},
-  journal={Journal of Labor Economics}, note={Forthcoming}, year={2024}
+  journal={Journal of Labor Economics}, note={Published online 8 October 2025}, year={2025},
+  doi={10.1086/739022}
 }
 ```
 :::
