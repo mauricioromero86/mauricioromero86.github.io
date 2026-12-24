@@ -137,7 +137,9 @@ python tools/gen-research-jsonld.py   # regenerate _includes/research-jsonld.htm
   teaching `.qmd` files. Do not remove the render list.
   Paper pages (`pdfs/papers/<slug>.qmd`: abstract, citation, `citation_*` tags) must stay in the
   same folder as their PDF: Google Scholar ignores `citation_pdf_url` otherwise. If a PDF, DOI or
-  abstract changes, update its page too.
+  abstract changes, update its page too. They are deliberately not linked from `research.qmd` and are
+  left out of the site search (`search: false`): Mauricio wants them for crawlers and LLMs, not
+  visitors. The sitemap, `llms.txt` and the research JSON-LD point to them. Do not add hidden links.
 
 PDF compression (target: get repo under ~1 GB for GitHub Pages):
 ```powershell

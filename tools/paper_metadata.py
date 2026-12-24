@@ -111,6 +111,15 @@ class Paper:
         return PAPERS_DIR / self.md_name
 
     @property
+    def page_url(self) -> str:
+        """URL of the paper's own page (a .qmd beside the PDF), or "" if none."""
+        tag = f'name="citation_pdf_url" content="{SITE_URL}/pdfs/papers/{self.pdf}"'
+        for qmd in sorted(PAPERS_DIR.glob("*.qmd")):
+            if tag in qmd.read_text(encoding="utf-8"):
+                return f"{SITE_URL}/pdfs/papers/{qmd.stem}.html"
+        return ""
+
+    @property
     def pdf_path(self) -> Path:
         return PAPERS_DIR / self.pdf
 

@@ -81,6 +81,8 @@ def main(argv=None) -> int:
         if desc and desc != p.title:
             line += f": {desc}"
         line += f" (PDF: {p.pdf_url})"
+        if p.page_url:
+            line += f" (Abstract and citation: {p.page_url})"
         out.append(line)
 
     out.append("")  # trailing newline

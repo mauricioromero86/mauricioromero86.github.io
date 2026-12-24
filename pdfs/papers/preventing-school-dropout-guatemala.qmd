@@ -2,6 +2,7 @@
 title: "Preventing School Dropout at Scale: Experimental Evidence from Guatemala"
 description: "Journal of Labor Economics, 2025. Free full text, abstract, citation and links."
 toc: false
+search: false
 include-in-header:
   - text: |
       <meta name="citation_title" content="Preventing School Dropout at Scale: Experimental Evidence from Guatemala">

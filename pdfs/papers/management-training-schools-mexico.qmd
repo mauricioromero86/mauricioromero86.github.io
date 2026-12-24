@@ -2,6 +2,7 @@
 title: "Direct vs indirect management training: Experimental evidence from schools in Mexico"
 description: "Journal of Development Economics, 2022. Free full text, abstract, citation and links."
 toc: false
+search: false
 include-in-header:
   - text: |
       <meta name="citation_title" content="Direct vs indirect management training: Experimental evidence from schools in Mexico">

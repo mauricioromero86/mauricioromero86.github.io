@@ -81,6 +81,9 @@ def _article(p) -> tuple[dict, list[str]]:
         omitted.append("identifier")
         omitted.append("url")
 
+    if p.page_url:
+        node["mainEntityOfPage"] = p.page_url
+
     if p.abstract:
         node["abstract"] = p.abstract
     else:

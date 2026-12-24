@@ -2,6 +2,7 @@
 title: "How to make replication the norm"
 description: "Nature, 2018. Free full text, summary, citation and links."
 toc: false
+search: false
 include-in-header:
   - text: |
       <meta name="citation_title" content="How to make replication the norm">
