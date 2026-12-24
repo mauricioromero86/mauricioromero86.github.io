@@ -379,6 +379,7 @@ gtag('config', 'G-JM6020WT15', { 'anonymize_ip': true});
   <ul class="collapse">
   <li><a href="#start-here" id="toc-start-here" class="nav-link active" data-scroll-target="#start-here">Start here</a></li>
   <li><a href="#understanding-ai" id="toc-understanding-ai" class="nav-link" data-scroll-target="#understanding-ai">Understanding AI and using it well</a></li>
+  <li><a href="#how-llms-work" id="toc-how-llms-work" class="nav-link" data-scroll-target="#how-llms-work">How LLMs work</a></li>
   <li><a href="#learning" id="toc-learning" class="nav-link" data-scroll-target="#learning">Learning, reading, and studying</a></li>
   <li><a href="#data-analysis" id="toc-data-analysis" class="nav-link" data-scroll-target="#data-analysis">Data analysis and research demonstrations</a></li>
   <li><a href="#writing-and-verification" id="toc-writing-and-verification" class="nav-link" data-scroll-target="#writing-and-verification">Writing, project instructions, and verification</a></li>
@@ -419,7 +420,7 @@ gtag('config', 'G-JM6020WT15', { 'anonymize_ip': true});
 
 <p><a href="analisis-empirico.html#ai-resources">← Seminario de Análisis Empírico</a></p>
 <p><strong>Seminario de Análisis Empírico · Fall 2026</strong></p>
-<p>These 54 resources cover using AI, learning, empirical research, writing, and verification. <strong>★ marks eight starting points.</strong> The remaining entries are optional; advanced references are labeled.</p>
+<p>These 59 resources cover how LLMs work, using AI, learning, empirical research, writing, and verification. <strong>★ marks nine starting points.</strong> The remaining entries are optional; advanced references are labeled.</p>
 <p>Use the course’s desktop and RStudio setup for practical work. Technical demonstrations can be watched for their approach. Older resources retain useful examples, while their model, pricing, and interface discussions reflect their publication dates.</p>
 <section id="start-here" class="level2">
 <h2 class="anchored" data-anchor-id="start-here">Start here</h2>
@@ -433,41 +434,46 @@ gtag('config', 'G-JM6020WT15', { 'anonymize_ip': true});
 </thead>
 <tbody>
 <tr class="odd">
+<td>Understand what an LLM is</td>
+<td><a href="#ai-55">55. 3Blue1Brown: LLMs explained briefly</a></td>
+<td>Whole video, 8 minutes</td>
+</tr>
+<tr class="even">
 <td>See practical uses</td>
 <td><a href="#ai-1">1. Karpathy: How I use LLMs</a></td>
 <td>31:00–1:14:02</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Use AI to learn</td>
 <td><a href="#ai-9">9. The Mollicks: AI for Students</a></td>
 <td>Short video</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Study with your sources</td>
 <td><a href="#ai-11">11. NotebookLM study guide</a></td>
 <td>Select one reading and try a study activity</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Work with an agent</td>
 <td><a href="#ai-14">14. Panjwani: Codex Desktop</a></td>
 <td>7:25–12:39 and 15:50–47:21</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Go from data to a figure</td>
 <td><a href="#ai-16">16. Goldsmith-Pinkham: Data Analysis</a></td>
 <td>22:24–35:20</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Use AI for writing and thinking</td>
 <td><a href="#ai-25">25. Goldsmith-Pinkham: Writing &amp; Thinking</a></td>
 <td>1:27–18:12 and 35:37–43:42</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Structure the work</td>
 <td><a href="#ai-32">32. Matray: Core Workflow</a></td>
 <td>Worked R example</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Check the result</td>
 <td><a href="#ai-33">33. Matray: Common Failures</a></td>
 <td>Failure examples and verification checks</td>
@@ -485,6 +491,16 @@ gtag('config', 'G-JM6020WT15', { 'anonymize_ip': true});
 <li><p><span id="ai-5"></span><strong>Mollick — <a href="https://www.oneusefulthing.org/p/15-times-to-use-ai-and-5-not-to">15 Times to Use AI, and 5 Not to</a></strong> · Essay. Choosing tasks for which you can evaluate the output.</p></li>
 <li><p><span id="ai-6"></span><strong>Gábor Békés — <a href="https://gabors-data-analysis.com/courses/da-w-ai-2025/da-w-ai-01-llm-course.html">Data Analysis with AI: Concepts</a></strong> · Open slides. Concepts, context, applications, and failure modes.</p></li>
 <li><p><span id="ai-7"></span><strong>Jascha Sohl-Dickstein — <a href="https://slideslive.com/39064423/advice-for-a-young-investigator-in-the-first-and-last-days-of-the-anthropocene">Advice for a Young Investigator in the First and Last Days of the Anthropocene</a></strong> · Talk. Research and career choices under forecasts of rapid AI progress. A related <a href="https://x.com/ecommartinez/status/2111755238327628202">Spanish-language X post</a> discusses this topic; the recording version in that post has not been confirmed.</p></li>
+</ol>
+</section>
+<section id="how-llms-work" class="level2">
+<h2 class="anchored" data-anchor-id="how-llms-work">How LLMs work</h2>
+<ol start="55" type="1">
+<li><p><span id="ai-55"></span>★ <strong>3Blue1Brown — <a href="https://www.youtube.com/watch?v=LPZh9BOjkQs">Large Language Models explained briefly</a></strong> · Video, 8 minutes. Next-word prediction, pretraining, training on human feedback, and attention.</p></li>
+<li><p><span id="ai-56"></span><strong>3Blue1Brown — <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformers, the tech behind LLMs</a></strong> · Video, 27 minutes, more technical. Suggested excerpts: <strong>1:22–2:52</strong> on repeated prediction and sampling, and <strong>23:55–25:06</strong> on temperature. In <a href="https://www.youtube.com/watch?v=eMlx5fFNoYc&amp;t=120s">Attention in transformers</a>, <strong>2:00–2:52</strong> shows how context changes what a word means to the model. The <a href="https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi">full series</a> starts with neural networks.</p></li>
+<li><p><span id="ai-57"></span><strong>Carl Bergstrom and Jevin West — <a href="https://thebullshitmachines.com/">Modern-Day Oracles or Bullshit Machines?</a></strong> · Online course in lessons of five to ten minutes. How LLMs work, when they save time, and when they mislead.</p></li>
+<li><p><span id="ai-58"></span><strong>OpenAI — <a href="https://openai.com/index/why-language-models-hallucinate/">Why language models hallucinate</a></strong> · Article from a model provider. Tests that score only accuracy reward guessing over admitting uncertainty.</p></li>
+<li><p><span id="ai-59"></span><strong>Anthropic — <a href="https://www.anthropic.com/research/tracing-thoughts-language-model">Tracing the thoughts of a large language model</a></strong> · Article from a model provider. A model’s account of its reasoning can differ from what it computed. Start with the mental-math example.</p></li>
 </ol>
 </section>
 <section id="learning" class="level2">
@@ -566,7 +582,7 @@ gtag('config', 'G-JM6020WT15', { 'anonymize_ip': true});
 </section>
 <section id="resource-notes" class="level2">
 <h2 class="anchored" data-anchor-id="resource-notes">Resource notes</h2>
-<p>Compiled 18 October 2026. Descriptions and suggested excerpts were checked against author or publisher pages. Complete playback and software workflows were not independently tested. Subscription and access requirements can change.</p>
+<p>Compiled 18 October 2026; items 55–59 added 24 December 2026. Descriptions and suggested excerpts were checked against author or publisher pages. Complete playback and software workflows were not independently tested. Subscription and access requirements can change.</p>
 <p>Resources on AI’s future present their speakers’ arguments and forecasts. Check the evidence supporting each claim, just as you would for any other reading.</p>
 <p><a href="analisis-empirico.html#ai-resources">← Return to the course</a></p>
 
