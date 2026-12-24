@@ -9,8 +9,14 @@ pdf_url: "https://mauricio-romero.com/pdfs/papers/ueaf089.pdf"
 canonical_url: "https://mauricio-romero.com/pdfs/papers/ueaf089.pdf.md"
 source: research.qmd
 note: >-
-  Machine-readable Markdown version of the paper, generated for LLMs.
+  Machine-readable Markdown version of the paper, generated for LLMs. Converted automatically; conversion errors are possible, and the PDF is authoritative and holds the figures.
 ---
+
+# The Productivity of Public and Private Preschools (and Schools): Evidence from India
+
+Petter Berg, Mauricio Romero, Abhijeet Singh
+
+> Published version, open access under CC BY-NC-ND. Petter Berg, Mauricio Romero and Abhijeet Singh (2026), "The Productivity of Public and Private Preschools (and Schools): Evidence from India," The Economic Journal, 136(676), 1254–1279. https://doi.org/10.1093/ej/ueaf089
 
 <span id="page-0-0"></span>*The Economic Journal*, **136** (*May*), 1254–1279 https://doi.org/10.1093/ej/ueaf089 © The Author(s) 2025. Published by Oxford University Press on behalf of Royal Economic Society. This is an Open Access article distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivs licence [\(https://creativecommons.org/licenses/by-nc-nd/4.0/\)](https://creativecommons.org/licenses/by-nc-nd/4.0/), which permits non-commercial reproduction and distribution of the work, in any medium, provided the original work is not altered or transformed in any way, and that the work is properly cited. For commercial re-use, please contact [reprints@oup.com](mailto:reprints@oup.com) for reprints and translation rights for reprints. All other permissions can be obtained through our RightsLink service via the Permissions link on the article page on our site-for further information please contact [journals.permissions@oup.com.](mailto:journals.permissions@oup.com)
 
@@ -153,7 +159,7 @@ Table 1. Child and Household Characteristics by Age and Enrolment Status.
 |                                                                                                                                          | No school | Public | Private   | Diff.    | Public | Private     | Diff.    |
 | Panel A: age 4                                                                                                                           |           |        |           |          |        |             |          |
 | Female                                                                                                                                   | 0.55      | 0.48   | 0.45      | -0.03    | 0.43   | 0.65        | 0.21     |
-| Mother educ.: <gr. 9<="" td=""><td>0.26</td><td>0.24</td><td>0.16</td><td>-0.08***</td><td>0.27</td><td>0.12</td><td>-0.15</td></gr.>    | 0.26      | 0.24   | 0.16      | -0.08*** | 0.27   | 0.12        | -0.15    |
+| Mother educ.: < Gr. 9 | 0.26      | 0.24   | 0.16      | -0.08*** | 0.27   | 0.12        | -0.15    |
 | Mother educ.: $\geq$ Gr. 12                                                                                                              | 0.29      | 0.35   | 0.60      | 0.25***  | 0.46   | 0.53        | 0.07     |
 | SES percentile                                                                                                                           | 49.11     | 47.20  | 65.60     | 18.40*** | 55.78  | 66.18       | 10.39    |
 | Math IRT score in 2022                                                                                                                   | -1.34     | -1.27  | -1.10     | 0.17***  | -0.73  | -0.65       | 0.07     |
@@ -162,7 +168,7 @@ Table 1. Child and Household Characteristics by Age and Enrolment Status.
 | Observations                                                                                                                             | 87        | 1,349  | 726       |          | 37     | 17          |          |
 | Panel B: age 5                                                                                                                           |           |        |           |          |        |             |          |
 | Female                                                                                                                                   | 0.46      | 0.51   | 0.46      | -0.05    | 0.51   | 0.50        | -0.01    |
-| Mother educ.: <gr. 9<="" td=""><td>0.28</td><td>0.23</td><td>0.16</td><td>-0.07***</td><td>0.25</td><td>0.15</td><td>-0.10***</td></gr.> | 0.28      | 0.23   | 0.16      | -0.07*** | 0.25   | 0.15        | -0.10*** |
+| Mother educ.: < Gr. 9 | 0.28      | 0.23   | 0.16      | -0.07*** | 0.25   | 0.15        | -0.10*** |
 | Mother educ.: ≥Gr. 12                                                                                                                    | 0.40      | 0.34   | 0.57      | 0.24***  | 0.31   | 0.56        | 0.25***  |
 | SES percentile                                                                                                                           | 43.98     | 45.25  | 67.74     | 22.49*** | 43.87  | 66.58       | 22.71*** |
 | Math IRT score in 2022                                                                                                                   | -0.99     | -1.04  | -0.66     | 0.38***  | -0.81  | -0.36       | 0.45***  |
@@ -171,7 +177,7 @@ Table 1. Child and Household Characteristics by Age and Enrolment Status.
 | Observations                                                                                                                             | 50        | 683    | 592       |          | 1,132  | 434         |          |
 | Panel C: ages 6-10                                                                                                                       |           |        |           |          |        |             |          |
 | Female                                                                                                                                   | 0.44      | 0.40   | 0.34      | -0.06    | 0.51   | 0.44        | -0.07*** |
-| Mother educ.: <gr. 9<="" td=""><td>0.26</td><td>0.00</td><td>0.12</td><td>0.12</td><td>0.31</td><td>0.15</td><td>-0.16***</td></gr.>     | 0.26      | 0.00   | 0.12      | 0.12     | 0.31   | 0.15        | -0.16*** |
+| Mother educ.: < Gr. 9 | 0.26      | 0.00   | 0.12      | 0.12     | 0.31   | 0.15        | -0.16*** |
 | Mother educ.: $\geq$ Gr. 12                                                                                                              | 0.21      | 0.20   | 0.52      | 0.32**   | 0.24   | 0.51        | 0.27***  |
 | SES percentile                                                                                                                           | 46.87     | 44.47  | 68.45     | 23.98*** | 42.66  | 63.25       | 20.60*** |
 | Math IRT score in 2022                                                                                                                   | 0.29      | -0.30  | -0.44     | -0.14    | 0.62   | 0.92        | 0.30***  |
@@ -285,7 +291,7 @@ Table 3. Robustness of the Private School Premium.
 |-----------------------------|----------|--------------|--------------|--------------|-----------|------------------------|--------------|--------------|
 |                             | (1)      | (2)          | (3)          | (4)          | (5)       | (6)                    | (7)          | (8)          |
 | Panel A: age 4              |          |              |              |              |           |                        |              |              |
-| Private school              | 0.737*   | *** 0.736*   | ** 0.724*    | *** 0.724*   | ** 0.588* | ** 0.585 <sup>°</sup>  | *** 0.565**  | * 0.573*     |
+| Private school              | 0.737*** | 0.736*** | 0.724*** | 0.724*** | 0.588*** | 0.585*** | 0.565*** | 0.573*** |
 |                             | (0.051)  | (0.051)      | (0.051)      | (0.051)      | (0.054)   | (0.054)                | (0.054)      | (0.056)      |
 | RV                          | 0.31     | 0.31         | 0.31         | 0.30         | 0.24      | 0.24                   | 0.23         | 0.24         |
 | $RV_{\alpha=0.05}$          | 0.28     | 0.28         | 0.27         | 0.27         | 0.20      | 0.20                   | 0.20         | 0.20         |
@@ -294,14 +300,14 @@ Table 3. Robustness of the Private School Premium.
 | $R_{D\sim Z X}^2$           | 0.16     | 0.15         | 0.15         | 0.13         | 0.16      | 0.15                   | 0.15         | 0.13         |
 | Observations                | 1,839    | 1,839        | 1,839        | 1,802        | 1,839     | 1,839                  | 1,839        | 1,802        |
 | Panel B: ages 6–10          |          |              |              |              |           |                        |              |              |
-| Private school              | -0.005   | 0.012        | 0.012        | 0.014        | -0.172**  | ** -0.192 <sup>3</sup> | *** -0.192** | * -0.178*    |
+| Private school              | -0.005   | 0.012        | 0.012        | 0.014        | -0.172*** | -0.192*** | -0.192*** | -0.178*** |
 |                             | (0.019)  | (0.019)      | (0.019)      | (0.020)      | (0.022)   | (0.022)                | (0.022)      | (0.023)      |
 | RV                          | 0.00     | 0.01         | 0.01         | 0.01         | 0.08      | 0.09                   | 0.09         | 0.08         |
 | $RV_{\alpha=0.05}$          | _        | _            | _            | _            | 0.06      | 0.07                   | 0.07         | 0.06         |
 | $R_{Y \sim D X}^2$          | 0.00     | 0.00         | 0.00         | 0.00         | 0.01      | 0.01                   | 0.01         | 0.01         |
 | $R_{V\sim Z D,Y}^2$         | 0.25     | 0.03         | 0.03         | 0.02         | 0.32      | 0.07                   | 0.07         | 0.06         |
 | $R_{D\sim Z X}^2$           | 0.18     | 0.17         | 0.18         | 0.15         | 0.17      | 0.17                   | 0.17         | 0.14         |
-| Observations                | 14,344   | 14,344       | 14,344       | 13,932       | 14,344    | 14,344                 | 14,344 1     | 3,932        |
+| Observations                | 14,344   | 14,344       | 14,344       | 13,932       | 14,344    | 14,344                 | 14,344 | 13,932 |
 | Core controls               | <b>√</b> | <b>√</b>     | <b>√</b>     | <b>√</b>     | <b>√</b>  | <b>√</b>               | <b>√</b>     | <b>√</b>     |
 | Lagged, squared             |          | $\checkmark$ | $\checkmark$ | $\checkmark$ |           | $\checkmark$           | ✓            | $\checkmark$ |
 | Tamil & math scores         |          |              |              |              |           |                        |              |              |
@@ -343,94 +349,24 @@ In this model,  $\theta_{slv}$  captures the improvement in test scores between 
 
 Downloaded from https://academic.oup.com/ej/article/136/676/1254/8266829 by guest on 31 May 2026
 
-| Levels.        |
-|----------------|
-|                |
-|                |
-| mary           |
-|                |
-|                |
-| Pri            |
-|                |
-|                |
-| and            |
-|                |
-|                |
-|                |
-|                |
-|                |
-| Preschool      |
-|                |
-|                |
-|                |
-|                |
-|                |
-| Scores:        |
-|                |
-|                |
-| Test           |
-|                |
-|                |
-| 2023           |
-|                |
-|                |
-|                |
-|                |
-|                |
-|                |
-| %) in          |
-| 25             |
-|                |
-| m              |
-|                |
-|                |
-|                |
-|                |
-|                |
-|                |
-|                |
-|                |
-|                |
-| Gap (Top/Botto |
-|                |
-|                |
-|                |
-| SES            |
-|                |
-|                |
-|                |
-| of the         |
-|                |
-|                |
-|                |
-|                |
-|                |
-|                |
-| mposition      |
-|                |
-|                |
-|                |
-| Deco           |
-|                |
-| 4.             |
-|                |
-|                |
-|                |
-| Table          |
-|                |
-
 <span id="page-15-0"></span>
 
-|                                      |          | Age 4    |                                |          | Age 5     |                               |          | Ages 6–10 |                                 |
-|--------------------------------------|----------|----------|--------------------------------|----------|-----------|-------------------------------|----------|-----------|---------------------------------|
-|                                      | (1)      | (2)      | (3)                            | (4)      | (5)       | (6)                           | (7)      | (8)       | (9)                             |
-| math<br>Panel A:                     |          |          |                                |          |           |                               |          |           |                                 |
-| Top 25% SES                          | 0.434∗∗∗ | 0.412∗∗∗ | 0.169∗                         | 0.307∗∗∗ | 0.250∗∗∗  | 0.143∗                        | 0.238∗∗∗ | 0.164∗∗∗  | 0.155∗∗∗                        |
-| Private school                       | (0.072)  | (0.072)  | 0.680∗∗∗<br>(0.081)<br>(0.080) | (0.056)  | (0.055)   | 0.249∗∗<br>(0.065)<br>(0.075) | (0.029)  | (0.026)   | (0.026)<br>(0.026)<br>0.024     |
-| Tamil<br>Panel B:                    |          |          |                                |          |           |                               |          |           |                                 |
-| Top 25% SES                          | 0.356∗∗∗ | 0.329∗∗∗ | 0.135                          | 0.147∗   | 0.086     | 0.054                         | 0.099∗∗  | 0.053     | 0.105∗∗∗                        |
-| Private school                       | (0.068)  | (0.067)  | 0.541∗∗∗<br>(0.069)<br>(0.081) | (0.061)  | (0.063)   | (0.067)<br>(0.073)<br>0.074   | (0.030)  | (0.027)   | −0.142∗∗∗<br>(0.030)<br>(0.031) |
-| Lagged score control<br>Observations | 914      | 914<br>  | 914<br>                        | 1,360    | 1,360<br> | 1,360<br>                     | 6,873    | <br>6,873 | <br>6,873                       |
+Table 4. Decomposition of the SES Gap (Top/Bottom 25%) in 2023 Test Scores: Preschool and Primary Levels.
+
+|  | Age 4 (1) | Age 4 (2) | Age 4 (3) | Age 5 (4) | Age 5 (5) | Age 5 (6) | Ages 6–10 (7) | Ages 6–10 (8) | Ages 6–10 (9) |
+|---|---|---|---|---|---|---|---|---|---|
+| Panel A: math |  |  |  |  |  |  |  |  |  |
+| Top 25% SES | 0.434*** | 0.412*** | 0.169* | 0.307*** | 0.250*** | 0.143* | 0.238*** | 0.164*** | 0.155*** |
+|  | (0.072) | (0.072) | (0.081) | (0.056) | (0.055) | (0.065) | (0.029) | (0.026) | (0.026) |
+| Private school |  |  | 0.680*** |  |  | 0.249** |  |  | 0.024 |
+|  |  |  | (0.080) |  |  | (0.075) |  |  | (0.026) |
+| Panel B: Tamil |  |  |  |  |  |  |  |  |  |
+| Top 25% SES | 0.356*** | 0.329*** | 0.135 | 0.147* | 0.086 | 0.054 | 0.099** | 0.053 | 0.105*** |
+|  | (0.068) | (0.067) | (0.069) | (0.061) | (0.063) | (0.067) | (0.030) | (0.027) | (0.030) |
+| Private school |  |  | 0.541*** |  |  | 0.074 |  |  | -0.142*** |
+|  |  |  | (0.081) |  |  | (0.073) |  |  | (0.031) |
+| Lagged score control |  | ✓ | ✓ |  | ✓ | ✓ |  | ✓ | ✓ |
+| Observations | 914 | 914 | 914 | 1,360 | 1,360 | 1,360 | 6,873 | 6,873 | 6,873 |
 
 *Notes:* Robust SEs, clustered at the village level, are reported in parentheses. Village fixed effects and controls for child gender are included in all regressions. Test scores refer to the IRT EAP scores, standardised with respect to children aged five in the 2022 assessments. The SES index is based on questions regarding the availability of household amenities and computed with PCA. The omitted category contains students in households with an SES index below the 25th percentile. Households with an SES index between
 
