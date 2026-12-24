@@ -3,7 +3,7 @@ title: "Misinformation About HIV and Negative Attitudes Toward Homosexuality and
 authors_and_venue: "with Federico Andrade-Rivas - International Journal of Public Opinion Research 29(3), 2017"
 venue: "International Journal of Public Opinion Research"
 year: 2017
-doi: "10.1093/ijpor/edw009"
+doi: "10.1093/ijpor/edw011"
 abstract: "The rights of homosexuals and same-sex couples are currently the subject of debate on the public stage and in courtrooms around the world. This debate is often colored by prejudice and misconceptions regarding homosexuality, particularly in low- and middle-income countries. This study investigates the opinions of Colombian women about same-sex couples' rights and women's attitudes toward a homosexual child (maternal acceptance). Using a nationally representative data set, we find that younger, wealthier, and more educated Colombian women are more likely to support their homosexual child and approve of same-sex couples' rights, while women with misconceptions regarding the human immunodeficiency virus and homosexuality are less likely to be supportive of a homosexual child and less likely to approve of same-sex couples' rights."
 pdf_url: "https://mauricio-romero.com/pdfs/papers/HIV_FinalDraft.pdf"
 canonical_url: "https://mauricio-romero.com/pdfs/papers/HIV_FinalDraft.pdf.md"

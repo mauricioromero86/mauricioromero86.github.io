@@ -1,5 +1,5 @@
 ---
-title: "Inputs, Incentives, and Complementarities in Primary Education: Experimental Evidence from Tanzania"
+title: "Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania"
 authors_and_venue: "with Karthik Muralidharan, Isaac Mbiti, Youdi Schipper, Constantine Manda, and Rakesh Rajani - Quarterly Journal of Economics 134(3), 2019"
 venue: "Quarterly Journal of Economics"
 year: 2019
