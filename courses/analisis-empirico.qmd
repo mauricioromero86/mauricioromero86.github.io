@@ -43,7 +43,7 @@ Download and install [Antigravity](https://antigravity.google/download). Follow 
 
 ### AI resource library {#ai-resources}
 
-[Browse the AI resource library](analisis-empirico-ai-resources.html): 54 podcasts, videos, tutorials, and research workflows, organized by topic. Eight starting points, suggested excerpts, and advanced references help you choose what to explore.
+[Browse the AI resource library](analisis-empirico-ai-resources.html): 59 podcasts, videos, tutorials, and research workflows, organized by topic. Nine starting points, suggested excerpts, and advanced references help you choose what to explore.
 
 ### Examples of empirical work
 

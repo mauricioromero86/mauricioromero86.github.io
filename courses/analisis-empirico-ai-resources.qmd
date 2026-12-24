@@ -10,7 +10,7 @@ toc-depth: 2
 
 **Seminario de Análisis Empírico · Fall 2026**
 
-These 54 resources cover using AI, learning, empirical research, writing, and verification. **★ marks eight starting points.** The remaining entries are optional; advanced references are labeled.
+These 59 resources cover how LLMs work, using AI, learning, empirical research, writing, and verification. **★ marks nine starting points.** The remaining entries are optional; advanced references are labeled.
 
 Use the course's desktop and RStudio setup for practical work. Technical demonstrations can be watched for their approach. Older resources retain useful examples, while their model, pricing, and interface discussions reflect their publication dates.
 
@@ -18,6 +18,7 @@ Use the course's desktop and RStudio setup for practical work. Technical demonst
 
 | Goal | Resource | Suggested part |
 |---|---|---|
+| Understand what an LLM is | [55. 3Blue1Brown: LLMs explained briefly](#ai-55) | Whole video, 8 minutes |
 | See practical uses | [1. Karpathy: How I use LLMs](#ai-1) | 31:00–1:14:02 |
 | Use AI to learn | [9. The Mollicks: AI for Students](#ai-9) | Short video |
 | Study with your sources | [11. NotebookLM study guide](#ai-11) | Select one reading and try a study activity |
@@ -42,6 +43,18 @@ Use the course's desktop and RStudio setup for practical work. Technical demonst
 6. <span id="ai-6"></span>**Gábor Békés — [Data Analysis with AI: Concepts](https://gabors-data-analysis.com/courses/da-w-ai-2025/da-w-ai-01-llm-course.html)** · Open slides. Concepts, context, applications, and failure modes.
 
 7. <span id="ai-7"></span>**Jascha Sohl-Dickstein — [Advice for a Young Investigator in the First and Last Days of the Anthropocene](https://slideslive.com/39064423/advice-for-a-young-investigator-in-the-first-and-last-days-of-the-anthropocene)** · Talk. Research and career choices under forecasts of rapid AI progress. A related [Spanish-language X post](https://x.com/ecommartinez/status/2111755238327628202) discusses this topic; the recording version in that post has not been confirmed.
+
+## How LLMs work {#how-llms-work}
+
+55. <span id="ai-55"></span>★ **3Blue1Brown — [Large Language Models explained briefly](https://www.youtube.com/watch?v=LPZh9BOjkQs)** · Video, 8 minutes. Next-word prediction, pretraining, training on human feedback, and attention.
+
+56. <span id="ai-56"></span>**3Blue1Brown — [Transformers, the tech behind LLMs](https://www.youtube.com/watch?v=wjZofJX0v4M)** · Video, 27 minutes, more technical. Suggested excerpts: **1:22–2:52** on repeated prediction and sampling, and **23:55–25:06** on temperature. In [Attention in transformers](https://www.youtube.com/watch?v=eMlx5fFNoYc&t=120s), **2:00–2:52** shows how context changes what a word means to the model. The [full series](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) starts with neural networks.
+
+57. <span id="ai-57"></span>**Carl Bergstrom and Jevin West — [Modern-Day Oracles or Bullshit Machines?](https://thebullshitmachines.com/)** · Online course in lessons of five to ten minutes. How LLMs work, when they save time, and when they mislead.
+
+58. <span id="ai-58"></span>**OpenAI — [Why language models hallucinate](https://openai.com/index/why-language-models-hallucinate/)** · Article from a model provider. Tests that score only accuracy reward guessing over admitting uncertainty.
+
+59. <span id="ai-59"></span>**Anthropic — [Tracing the thoughts of a large language model](https://www.anthropic.com/research/tracing-thoughts-language-model)** · Article from a model provider. A model's account of its reasoning can differ from what it computed. Start with the mental-math example.
 
 ## Learning, reading, and studying {#learning}
 
@@ -151,7 +164,7 @@ Use the course's desktop and RStudio setup for practical work. Technical demonst
 
 ## Resource notes {#resource-notes}
 
-Compiled 18 October 2026. Descriptions and suggested excerpts were checked against author or publisher pages. Complete playback and software workflows were not independently tested. Subscription and access requirements can change.
+Compiled 18 October 2026; items 55–59 added 24 December 2026. Descriptions and suggested excerpts were checked against author or publisher pages. Complete playback and software workflows were not independently tested. Subscription and access requirements can change.
 
 Resources on AI's future present their speakers' arguments and forecasts. Check the evidence supporting each claim, just as you would for any other reading.
 
