@@ -21,6 +21,7 @@ project:
     - data-code.qmd
     - cdmx.qmd
     - courses/*.qmd
+    - pdfs/papers/*.qmd
     - 404.qmd
 
 website:

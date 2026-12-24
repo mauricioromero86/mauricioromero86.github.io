@@ -1,0 +1,118 @@
+---
+title: "Direct vs indirect management training: Experimental evidence from schools in Mexico"
+description: "Journal of Development Economics, 2022. Free full text, abstract, citation and links."
+toc: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Direct vs indirect management training: Experimental evidence from schools in Mexico">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Bedoya, Juan">
+      <meta name="citation_author" content="Yanez-Pagans, Monica">
+      <meta name="citation_author" content="Silveyra, Marcela">
+      <meta name="citation_author" content="de Hoyos, Rafael">
+      <meta name="citation_publication_date" content="2022/01">
+      <meta name="citation_journal_title" content="Journal of Development Economics">
+      <meta name="citation_issn" content="0304-3878">
+      <meta name="citation_volume" content="154">
+      <meta name="citation_firstpage" content="102779">
+      <meta name="citation_doi" content="10.1016/j.jdeveco.2021.102779">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/management-training-schools-mexico.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/PEC_Management_004.pdf">
+      <meta name="citation_abstract" content="We use a large-scale randomized experiment (across 1,198 public primary schools in Mexico) to study the impact of providing schools directly with high-quality managerial training by professional trainers vis-à-vis through a cascade-style “train the trainer” model. The training focused on improving principals’ capacities to collect and use data to monitor students’ basic numeracy and literacy skills and to provide feedback to teachers on their instruction and pedagogical practices. After two years, the direct training improved schools’ managerial capacity by 0.13σ (p-value 0.018) (relative to “train the trainer” schools), but had no meaningful impact on student test scores (we can rule out an effect greater than 0.08σ at the 95% level).">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1016/j.jdeveco.2021.102779",
+       "headline": "Direct vs indirect management training: Experimental evidence from schools in Mexico",
+       "name": "Direct vs indirect management training: Experimental evidence from schools in Mexico",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Juan Bedoya"
+        },
+        {
+         "@type": "Person",
+         "name": "Monica Yanez-Pagans"
+        },
+        {
+         "@type": "Person",
+         "name": "Marcela Silveyra"
+        },
+        {
+         "@type": "Person",
+         "name": "Rafael de Hoyos"
+        }
+       ],
+       "datePublished": "2022-01",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Development Economics",
+        "issn": [
+         "0304-3878"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1016/j.jdeveco.2021.102779"
+       },
+       "sameAs": "https://doi.org/10.1016/j.jdeveco.2021.102779",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/management-training-schools-mexico.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/PEC_Management_004.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/PEC_Management_004.pdf.md"
+        }
+       ],
+       "abstract": "We use a large-scale randomized experiment (across 1,198 public primary schools in Mexico) to study the impact of providing schools directly with high-quality managerial training by professional trainers vis-à-vis through a cascade-style “train the trainer” model. The training focused on improving principals’ capacities to collect and use data to monitor students’ basic numeracy and literacy skills and to provide feedback to teachers on their instruction and pedagogical practices. After two years, the direct training improved schools’ managerial capacity by 0.13σ (p-value 0.018) (relative to “train the trainer” schools), but had no meaningful impact on student test scores (we can rule out an effect greater than 0.08σ at the 95% level)."
+      }
+      </script>
+---
+
+**Mauricio Romero**, Juan Bedoya, Monica Yanez-Pagans, Marcela Silveyra and Rafael de Hoyos
+
+## Abstract
+
+We use a large-scale randomized experiment (across 1,198 public primary schools in Mexico) to study the impact of providing schools directly with high-quality managerial training by professional trainers vis-à-vis through a cascade-style “train the trainer” model. The training focused on improving principals’ capacities to collect and use data to monitor students’ basic numeracy and literacy skills and to provide feedback to teachers on their instruction and pedagogical practices. After two years, the direct training improved schools’ managerial capacity by 0.13σ (p-value 0.018) (relative to “train the trainer” schools), but had no meaningful impact on student test scores (we can rule out an effect greater than 0.08σ at the 95% level).
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/PEC_Management_004.pdf)
+- [Full text (Markdown)](/pdfs/papers/PEC_Management_004.pdf.md)
+- [Journal page](https://doi.org/10.1016/j.jdeveco.2021.102779)
+- [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603366)
+- [Data and code](https://doi.org/10.7910/DVN/7SDWNS)
+
+## Cite
+
+Romero, M., Bedoya, J., Yanez-Pagans, M., Silveyra, M., & de Hoyos, R. (2022). Direct vs indirect management training: Experimental evidence from schools in Mexico. *Journal of Development Economics*, *154*, 102779. <https://doi.org/10.1016/j.jdeveco.2021.102779>
+
+```bibtex
+@article{romero2022direct,
+  title={Direct vs indirect management training: Experimental evidence from schools in Mexico},
+  author={Romero, Mauricio and Bedoya, Juan and Yanez-Pagans, Monica and Silveyra, Marcela and de Hoyos, Rafael},
+  journal={Journal of Development Economics},
+  volume={154},
+  pages={102779},
+  year={2022},
+  doi={10.1016/j.jdeveco.2021.102779}
+}
+```
+
+[All research papers](/research.qmd)

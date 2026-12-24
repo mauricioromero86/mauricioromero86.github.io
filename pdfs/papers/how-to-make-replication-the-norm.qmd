@@ -1,0 +1,114 @@
+---
+title: "How to make replication the norm"
+description: "Nature, 2018. Free full text, summary, citation and links."
+toc: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="How to make replication the norm">
+      <meta name="citation_author" content="Gertler, Paul">
+      <meta name="citation_author" content="Galiani, Sebastian">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_publication_date" content="2018/02/22">
+      <meta name="citation_journal_title" content="Nature">
+      <meta name="citation_issn" content="0028-0836">
+      <meta name="citation_issn" content="1476-4687">
+      <meta name="citation_volume" content="554">
+      <meta name="citation_issue" content="7693">
+      <meta name="citation_firstpage" content="417">
+      <meta name="citation_lastpage" content="419">
+      <meta name="citation_doi" content="10.1038/d41586-018-02108-9">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/how-to-make-replication-the-norm.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/d41586-018-02108-9.pdf">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1038/d41586-018-02108-9",
+       "headline": "How to make replication the norm",
+       "name": "How to make replication the norm",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Paul Gertler"
+        },
+        {
+         "@type": "Person",
+         "name": "Sebastian Galiani"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        }
+       ],
+       "datePublished": "2018-02-22",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Nature",
+        "issn": [
+         "0028-0836",
+         "1476-4687"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1038/d41586-018-02108-9"
+       },
+       "sameAs": "https://doi.org/10.1038/d41586-018-02108-9",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/how-to-make-replication-the-norm.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/d41586-018-02108-9.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/d41586-018-02108-9.pdf.md"
+        }
+       ],
+       "description": "The publishing system builds in resistance to replication. Paul Gertler, Sebastian Galiani and Mauricio Romero surveyed economics journals to find out how to fix it."
+      }
+      </script>
+---
+
+Paul Gertler, Sebastian Galiani and **Mauricio Romero**
+
+## Summary
+
+The publishing system builds in resistance to replication. Paul Gertler, Sebastian Galiani and Mauricio Romero surveyed economics journals to find out how to fix it.
+
+*This is the journal's own summary. The article is a comment and has no abstract.*
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/d41586-018-02108-9.pdf)
+- [Full text (Markdown)](/pdfs/papers/d41586-018-02108-9.pdf.md)
+- [Journal page](https://doi.org/10.1038/d41586-018-02108-9)
+- [NBER Working Paper 23576](https://www.nber.org/papers/w23576)
+- [Data and code](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/data-archive/replicationData_ReplicationNBERNature.zip)
+
+## Cite
+
+Gertler, P., Galiani, S., & Romero, M. (2018). How to make replication the norm. *Nature*, *554*(7693), 417–419. <https://doi.org/10.1038/d41586-018-02108-9>
+
+```bibtex
+@article{gertler2018replication,
+  title={How to make replication the norm},
+  author={Gertler, Paul and Galiani, Sebastian and Romero, Mauricio},
+  journal={Nature},
+  volume={554},
+  number={7693},
+  pages={417--419},
+  year={2018},
+  doi={10.1038/d41586-018-02108-9}
+}
+```
+
+[All research papers](/research.qmd)

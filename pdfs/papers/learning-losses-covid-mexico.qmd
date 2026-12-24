@@ -1,0 +1,117 @@
+---
+title: "Learning losses during the COVID-19 pandemic: Evidence from Mexico"
+description: "Economics of Education Review, 2024. Free full text, abstract, citation and links."
+toc: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Learning losses during the COVID-19 pandemic: Evidence from Mexico">
+      <meta name="citation_author" content="Alasino, Enrique">
+      <meta name="citation_author" content="Ramírez, María José">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Schady, Norbert">
+      <meta name="citation_author" content="Uribe, David">
+      <meta name="citation_publication_date" content="2024/02">
+      <meta name="citation_journal_title" content="Economics of Education Review">
+      <meta name="citation_issn" content="0272-7757">
+      <meta name="citation_volume" content="98">
+      <meta name="citation_firstpage" content="102492">
+      <meta name="citation_doi" content="10.1016/j.econedurev.2023.102492">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/learning-losses-covid-mexico.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/GTO_Learning_Loss.pdf">
+      <meta name="citation_abstract" content="This paper presents evidence of large learning losses and partial recovery in Guanajuato, Mexico, during and after the school closures related to the COVID-19 pandemic. Learning losses were estimated using administrative data from enrollment records and by comparing the results of a census-based standardized test administered to approximately 20,000 5th and 6th graders in: (a) March 2020 (a few weeks before school closed); (b) November 2021 (2 months after schools reopened); and (c) June of 2023 (21 months after schools re-opened and over three years after the pandemic started). On average, students performed 0.2 to 0.3 standard deviations lower in Spanish and math after schools reopened, equivalent to 0.66 to 0.87 years of schooling in Spanish and 0.87 to 1.05 years of schooling in math. By June of 2023, students were able to make up for ∼60% of the learning loss that built up during school closures but still scored 0.08–0.11 standard deviations below their pre-pandemic levels (equivalent to 0.23–0.36 years of schooling).">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1016/j.econedurev.2023.102492",
+       "headline": "Learning losses during the COVID-19 pandemic: Evidence from Mexico",
+       "name": "Learning losses during the COVID-19 pandemic: Evidence from Mexico",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Enrique Alasino"
+        },
+        {
+         "@type": "Person",
+         "name": "María José Ramírez"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Norbert Schady"
+        },
+        {
+         "@type": "Person",
+         "name": "David Uribe"
+        }
+       ],
+       "datePublished": "2024-02",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Economics of Education Review",
+        "issn": [
+         "0272-7757"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1016/j.econedurev.2023.102492"
+       },
+       "sameAs": "https://doi.org/10.1016/j.econedurev.2023.102492",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/learning-losses-covid-mexico.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/GTO_Learning_Loss.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/GTO_Learning_Loss.pdf.md"
+        }
+       ],
+       "abstract": "This paper presents evidence of large learning losses and partial recovery in Guanajuato, Mexico, during and after the school closures related to the COVID-19 pandemic. Learning losses were estimated using administrative data from enrollment records and by comparing the results of a census-based standardized test administered to approximately 20,000 5th and 6th graders in: (a) March 2020 (a few weeks before school closed); (b) November 2021 (2 months after schools reopened); and (c) June of 2023 (21 months after schools re-opened and over three years after the pandemic started). On average, students performed 0.2 to 0.3 standard deviations lower in Spanish and math after schools reopened, equivalent to 0.66 to 0.87 years of schooling in Spanish and 0.87 to 1.05 years of schooling in math. By June of 2023, students were able to make up for ∼60% of the learning loss that built up during school closures but still scored 0.08–0.11 standard deviations below their pre-pandemic levels (equivalent to 0.23–0.36 years of schooling)."
+      }
+      </script>
+---
+
+Enrique Alasino, María José Ramírez, **Mauricio Romero**, Norbert Schady and David Uribe
+
+## Abstract
+
+This paper presents evidence of large learning losses and partial recovery in Guanajuato, Mexico, during and after the school closures related to the COVID-19 pandemic. Learning losses were estimated using administrative data from enrollment records and by comparing the results of a census-based standardized test administered to approximately 20,000 5th and 6th graders in: (a) March 2020 (a few weeks before school closed); (b) November 2021 (2 months after schools reopened); and (c) June of 2023 (21 months after schools re-opened and over three years after the pandemic started). On average, students performed 0.2 to 0.3 standard deviations lower in Spanish and math after schools reopened, equivalent to 0.66 to 0.87 years of schooling in Spanish and 0.87 to 1.05 years of schooling in math. By June of 2023, students were able to make up for ∼60% of the learning loss that built up during school closures but still scored 0.08–0.11 standard deviations below their pre-pandemic levels (equivalent to 0.23–0.36 years of schooling).
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/GTO_Learning_Loss.pdf)
+- [Full text (Markdown)](/pdfs/papers/GTO_Learning_Loss.pdf.md)
+- [Journal page](https://doi.org/10.1016/j.econedurev.2023.102492)
+- [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603431)
+
+## Cite
+
+Alasino, E., Ramírez, M. J., Romero, M., Schady, N., & Uribe, D. (2024). Learning losses during the COVID-19 pandemic: Evidence from Mexico. *Economics of Education Review*, *98*, 102492. <https://doi.org/10.1016/j.econedurev.2023.102492>
+
+```bibtex
+@article{alasino2024learning,
+  title={Learning losses during the COVID-19 pandemic: Evidence from Mexico},
+  author={Alasino, Enrique and Ramírez, María José and Romero, Mauricio and Schady, Norbert and Uribe, David},
+  journal={Economics of Education Review},
+  volume={98},
+  pages={102492},
+  year={2024},
+  doi={10.1016/j.econedurev.2023.102492}
+}
+```
+
+[All research papers](/research.qmd)

@@ -1,0 +1,112 @@
+---
+title: "Preventing School Dropout at Scale: Experimental Evidence from Guatemala"
+description: "Journal of Labor Economics, 2025. Free full text, abstract, citation and links."
+toc: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Preventing School Dropout at Scale: Experimental Evidence from Guatemala">
+      <meta name="citation_author" content="Adelman, Melissa">
+      <meta name="citation_author" content="Haimovich, Francisco">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Vazquez, Emmanuel">
+      <meta name="citation_publication_date" content="2025/10/08">
+      <meta name="citation_journal_title" content="Journal of Labor Economics">
+      <meta name="citation_issn" content="0734-306X">
+      <meta name="citation_issn" content="1537-5307">
+      <meta name="citation_doi" content="10.1086/739022">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/preventing-school-dropout-guatemala.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/ENTRE___GUATE.pdf">
+      <meta name="citation_abstract" content="We evaluate a randomized dropout prevention program across 4,000 schools in Guatemala, where 30% of children leave school during the primary-to-secondary transition. Schools were assigned to receive a guidance manual and training; the manual, the training and a list of high-risk students; the manual, the training, the list, and behavioral nudges; or control. All treatments reduced dropout in the transition from primary to secondary by 1.2 percentage points from a 34% base, but effects faded after two years (i.e., there is no difference in the likelihood of being enrolled in secondary school after the first year). Still, the program increased years of schooling by 0.012, and its low cost (USD 2–3 per student) and successful large-scale implementation make it a promising, cost-effective approach to increasing schooling in resource-constrained contexts.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1086/739022",
+       "headline": "Preventing School Dropout at Scale: Experimental Evidence from Guatemala",
+       "name": "Preventing School Dropout at Scale: Experimental Evidence from Guatemala",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Melissa Adelman"
+        },
+        {
+         "@type": "Person",
+         "name": "Francisco Haimovich"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Emmanuel Vazquez"
+        }
+       ],
+       "datePublished": "2025-10-08",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Labor Economics",
+        "issn": [
+         "0734-306X",
+         "1537-5307"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1086/739022"
+       },
+       "sameAs": "https://doi.org/10.1086/739022",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/preventing-school-dropout-guatemala.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/ENTRE___GUATE.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/ENTRE___GUATE.pdf.md"
+        }
+       ],
+       "abstract": "We evaluate a randomized dropout prevention program across 4,000 schools in Guatemala, where 30% of children leave school during the primary-to-secondary transition. Schools were assigned to receive a guidance manual and training; the manual, the training and a list of high-risk students; the manual, the training, the list, and behavioral nudges; or control. All treatments reduced dropout in the transition from primary to secondary by 1.2 percentage points from a 34% base, but effects faded after two years (i.e., there is no difference in the likelihood of being enrolled in secondary school after the first year). Still, the program increased years of schooling by 0.012, and its low cost (USD 2–3 per student) and successful large-scale implementation make it a promising, cost-effective approach to increasing schooling in resource-constrained contexts."
+      }
+      </script>
+---
+
+Melissa Adelman, Francisco Haimovich, **Mauricio Romero** and Emmanuel Vazquez
+
+## Abstract
+
+We evaluate a randomized dropout prevention program across 4,000 schools in Guatemala, where 30% of children leave school during the primary-to-secondary transition. Schools were assigned to receive a guidance manual and training; the manual, the training and a list of high-risk students; the manual, the training, the list, and behavioral nudges; or control. All treatments reduced dropout in the transition from primary to secondary by 1.2 percentage points from a 34% base, but effects faded after two years (i.e., there is no difference in the likelihood of being enrolled in secondary school after the first year). Still, the program increased years of schooling by 0.012, and its low cost (USD 2–3 per student) and successful large-scale implementation make it a promising, cost-effective approach to increasing schooling in resource-constrained contexts.
+
+## Read the paper
+
+- [Full text (PDF, accepted manuscript)](/pdfs/papers/ENTRE___GUATE.pdf)
+- [Full text (Markdown)](/pdfs/papers/ENTRE___GUATE.pdf.md)
+- [Journal page](https://doi.org/10.1086/739022)
+- [Data and code](https://doi.org/10.7910/DVN/WHPHER)
+- [Trial registration (AEARCT-0004091)](https://www.socialscienceregistry.org/trials/4091)
+
+## Cite
+
+Adelman, M., Haimovich, F., Romero, M., & Vazquez, E. (2025). Preventing School Dropout at Scale: Experimental Evidence from Guatemala. *Journal of Labor Economics*. Published online 8 October 2025. <https://doi.org/10.1086/739022>
+
+```bibtex
+@article{adelman2025preventing,
+  title={Preventing School Dropout at Scale: Experimental Evidence from Guatemala},
+  author={Adelman, Melissa and Haimovich, Francisco and Romero, Mauricio and Vazquez, Emmanuel},
+  journal={Journal of Labor Economics},
+  note={Published online 8 October 2025},
+  year={2025},
+  doi={10.1086/739022}
+}
+```
+
+[All research papers](/research.qmd)

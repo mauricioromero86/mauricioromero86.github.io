@@ -132,9 +132,12 @@ python tools/gen-research-jsonld.py   # regenerate _includes/research-jsonld.htm
   marked Dropbox-ignored (`Set-Content -Path .quarto -Stream com.dropbox.ignored -Value 1`).
   Keep them ignored; if a render exits 1 only on a `_freeze`/temp `remove (os error 32)`, the
   HTML still built — re-run after the ignore propagates.
-- **Render scope:** `_quarto.yml` has an explicit `project: render:` list (`index`, `research`, `teaching`, `data-code`, `cdmx`, `courses/*.qmd`, `404`).
+- **Render scope:** `_quarto.yml` has an explicit `project: render:` list (`index`, `research`, `teaching`, `data-code`, `cdmx`, `courses/*.qmd`, `pdfs/papers/*.qmd`, `404`).
   Without it Quarto walks the whole tree (incl. `public_html/`) and tries to execute
   teaching `.qmd` files. Do not remove the render list.
+  Paper pages (`pdfs/papers/<slug>.qmd`: abstract, citation, `citation_*` tags) must stay in the
+  same folder as their PDF: Google Scholar ignores `citation_pdf_url` otherwise. If a PDF, DOI or
+  abstract changes, update its page too.
 
 PDF compression (target: get repo under ~1 GB for GitHub Pages):
 ```powershell

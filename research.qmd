@@ -1,7 +1,7 @@
 ---
 title: "Research"
 description: "Publications and working papers by Mauricio Romero in development, education, and public economics."
-date-modified: 2026-12-18
+date-modified: 2026-12-24
 include-in-header: _includes/research-jsonld.html
 toc: true
 toc-location: right
@@ -99,7 +99,7 @@ Almost a third of the world's forest area is communally managed. In principle, t
 
 with [Santiago Saavedra](https://sites.google.com/view/santiago-saavedra) · **European Economic Review** 138, 2021
 
-[Final Manuscript](/pdfs/papers/1-s2.0-S0014292121001768-main.pdf) · [Data and code](https://doi.org/10.7910/DVN/NML0MG) · [Markdown](/pdfs/papers/1-s2.0-S0014292121001768-main.pdf.md)
+[Paper page](/pdfs/papers/illegal-mining-tax-reform-colombia.qmd) · [Final Manuscript](/pdfs/papers/1-s2.0-S0014292121001768-main.pdf) · [Data and code](https://doi.org/10.7910/DVN/NML0MG) · [Markdown](/pdfs/papers/1-s2.0-S0014292121001768-main.pdf.md)
 
 ::: {#abs-4 .collapse .paper-panel}
 Achieving a fair distribution of resources is one of the goals of fiscal policy. To this end, governments often transfer tax resources from richer to more marginalized areas. In the context of mining in Colombia, we study whether lower transfers to the locality where the taxed economic activity takes place dampen local authorities' incentives to curb tax evasion. Using machine learning predictions on satellite imagery to identify mines allows us to overcome the challenge of measuring evasion. Employing difference-in-differences strategies, we find that reducing the share of revenue transferred back to mining municipalities leads to an increase in illegal mining. This result highlights the difficulties inherent in adequately redistributing tax revenues.
@@ -125,7 +125,7 @@ Achieving a fair distribution of resources is one of the goals of fiscal policy.
 
 with [Juan Bedoya](https://ideas.repec.org/f/pbe909.html), [Rafael de Hoyos](https://scholar.google.com/citations?user=-pavGw8AAAAJ&hl=en), Marcela Silveyra, and [Monica Yanez-Pagans](https://ideas.repec.org/e/pya150.html) · **Journal of Development Economics** 154, 2022
 
-[Final Manuscript](/pdfs/papers/PEC_Management_004.pdf) · [Data and code](https://doi.org/10.7910/DVN/7SDWNS) · [Harry Patrinos's blog](https://hpatrinos.com/2021/11/16/learning-loss-due-to-covid-19-its-real/) · [Original WP](https://hdl.handle.net/10986/35108) · [Markdown](/pdfs/papers/PEC_Management_004.pdf.md)
+[Paper page](/pdfs/papers/management-training-schools-mexico.qmd) · [Final Manuscript](/pdfs/papers/PEC_Management_004.pdf) · [Data and code](https://doi.org/10.7910/DVN/7SDWNS) · [Harry Patrinos's blog](https://hpatrinos.com/2021/11/16/learning-loss-due-to-covid-19-its-real/) · [Original WP](https://hdl.handle.net/10986/35108) · [Markdown](/pdfs/papers/PEC_Management_004.pdf.md)
 
 ::: {#abs-5 .collapse .paper-panel}
 We use a large-scale randomized experiment (across 1,198 public primary schools in Mexico) to study the impact of providing schools directly with high-quality managerial training by professional trainers vis-à-vis through a cascade-style "train the trainer" model. The training focused on improving principals' capacities to collect and use data to monitor students' basic numeracy and literacy skills and to provide feedback to teachers on their instruction and pedagogical practices. After two years, the direct training improved schools' managerial capacity by 0.13 standard deviations (p-value 0.018) (relative to "train the trainer" schools), but had no meaningful impact on student test scores (we can rule out an effect greater than 0.08 standard deviations at the 95% level).
@@ -229,7 +229,7 @@ We use a nationally representative field experiment in Tanzania to compare two t
 
 with Enrique Alasino, María José Ramírez, [Norbert Schady](https://www.worldbank.org/en/about/people/n/norbert-schady), and David Uribe · **Economics of Education Review** 98, 2024
 
-[Final Manuscript](/pdfs/papers/GTO_Learning_Loss.pdf) · [Blog (Nexos)](https://educacion.nexos.com.mx/perdidas-de-aprendizaje-durante-la-pandemia-y-ritmo-de-recuperacion-evidencia-de-guanajuato/) · [Markdown](/pdfs/papers/GTO_Learning_Loss.pdf.md)
+[Paper page](/pdfs/papers/learning-losses-covid-mexico.qmd) · [Final Manuscript](/pdfs/papers/GTO_Learning_Loss.pdf) · [Blog (Nexos)](https://educacion.nexos.com.mx/perdidas-de-aprendizaje-durante-la-pandemia-y-ritmo-de-recuperacion-evidencia-de-guanajuato/) · [Markdown](/pdfs/papers/GTO_Learning_Loss.pdf.md)
 
 ::: {#abs-9 .collapse .paper-panel}
 This paper presents evidence of large learning losses and partial recovery in Guanajuato, Mexico, during and after the school closures related to the COVID-19 pandemic. Learning losses were estimated using administrative data from enrollment records and by comparing the results of a census-based standardized test administered to approximately 20,000 5th and 6th graders in: (a) March 2020 (a few weeks before school closed); (b) November 2021 (2 months after schools reopened); and (c) June of 2023 (21 months after schools re-opened and over three years after the pandemic started). On average, students performed 0.2 to 0.3 standard deviations lower in Spanish and math after schools reopened, equivalent to 0.66 to 0.87 years of schooling in Spanish and 0.87 to 1.05 years of schooling in math. By June of 2023, students were able to make up for 60% of the learning loss that built up during school closures but still scored 0.08–0.11 standard deviations below their pre-pandemic levels (equivalent to 0.23–0.36 years of schooling).
@@ -359,7 +359,7 @@ We use a panel survey of 19,000 primary-school-aged children in rural Tamil Nadu
 
 with [Melissa Adelman](https://blogs.worldbank.org/team/melissa-adelman), [Francisco Haimovich](http://franciscohaimovich.weebly.com/), and [Emmanuel Vazquez](https://www.cedlas.econo.unlp.edu.ar/wp/evazquez/) · Forthcoming, **Journal of Labor Economics**
 
-[Final Manuscript](/pdfs/papers/ENTRE___GUATE.pdf) · [Earlier WP version](https://elibrary.worldbank.org/doi/abs/10.1596/1813-9450-9685) · [Data and code](https://doi.org/10.7910/DVN/WHPHER) · [Markdown](/pdfs/papers/ENTRE___GUATE.pdf.md)
+[Paper page](/pdfs/papers/preventing-school-dropout-guatemala.qmd) · [Final Manuscript](/pdfs/papers/ENTRE___GUATE.pdf) · [Earlier WP version](https://elibrary.worldbank.org/doi/abs/10.1596/1813-9450-9685) · [Data and code](https://doi.org/10.7910/DVN/WHPHER) · [Markdown](/pdfs/papers/ENTRE___GUATE.pdf.md)
 
 ::: {#abs-14 .collapse .paper-panel}
 We evaluate a randomized dropout prevention program across 4,000 schools in Guatemala, where 30% of children leave school during the primary-to-secondary transition. Schools were assigned to receive a guidance manual and training; the manual, the training and a list of high-risk students; the manual, the training, the list, and behavioral nudges; or control. All treatments reduced dropout in the transition from primary to secondary by 1.2 percentage points from a 34% base, but effects faded after two years (i.e., there is no difference in the likelihood of being enrolled in secondary school after the first year). Still, the program increased years of schooling by 0.012, and its low cost (USD 2–3 per student) and successful large-scale implementation make it a promising, cost-effective approach to increasing schooling in resource-constrained contexts.
@@ -409,7 +409,7 @@ The incidence of redistributive policies is central to whether they meet their s
 
 with [Paul Gertler](https://www.paulgertler.com/) and [Sebastian Galiani](https://econweb.umd.edu/~galiani/) · **Nature** 554, 2018
 
-[Final Manuscript](/pdfs/papers/d41586-018-02108-9.pdf) · [NBER WP No. 23576](https://www.nber.org/papers/w23576) · [Data and code](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/data-archive/replicationData_ReplicationNBERNature.zip) · [Mirror](http://econweb.umd.edu/~galiani/files/Replication%20NBER-Nature.zip) · [Markdown](/pdfs/papers/d41586-018-02108-9.pdf.md)
+[Paper page](/pdfs/papers/how-to-make-replication-the-norm.qmd) · [Final Manuscript](/pdfs/papers/d41586-018-02108-9.pdf) · [NBER WP No. 23576](https://www.nber.org/papers/w23576) · [Data and code](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/data-archive/replicationData_ReplicationNBERNature.zip) · [Mirror](http://econweb.umd.edu/~galiani/files/Replication%20NBER-Nature.zip) · [Markdown](/pdfs/papers/d41586-018-02108-9.pdf.md)
 
 ::: {#bib-15 .collapse .paper-panel}
 ```bibtex
