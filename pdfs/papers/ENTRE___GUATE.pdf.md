@@ -1,5 +1,5 @@
 ---
-title: "Preventing School Dropout: Experimental Evidence from Guatemala"
+title: "Preventing School Dropout at Scale: Experimental Evidence from Guatemala"
 authors_and_venue: "with Melissa Adelman, Francisco Haimovich, and Emmanuel Vazquez - Forthcoming, Journal of Labor Economics"
 venue: "Journal of Labor Economics"
 abstract: "We evaluate a randomized dropout prevention program across 4,000 schools in Guatemala, where 30% of children leave school during the primary-to-secondary transition. Schools were assigned to receive a guidance manual and training; the manual, the training and a list of high-risk students; the manual, the training, the list, and behavioral nudges; or control. All treatments reduced dropout in the transition from primary to secondary by 1.2 percentage points from a 34% base, but effects faded after two years (i.e., there is no difference in the likelihood of being enrolled in secondary school after the first year). Still, the program increased years of schooling by 0.012, and its low cost (USD 2–3 per student) and successful large-scale implementation make it a promising, cost-effective approach to increasing schooling in resource-constrained contexts."

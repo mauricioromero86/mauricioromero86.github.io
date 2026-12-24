@@ -14,7 +14,7 @@ Replication data and code for my published work are archived in public repositor
 
 - **Inputs, Incentives, and Complementarities (QJE 2019)** — KiuFunza Tanzania data: [Harvard Dataverse](https://doi.org/10.7910/DVN/XAOOTR)
 - **Outsourcing Education / Beyond Short-term Learning Gains (Liberia)** — [Harvard Dataverse](https://doi.org/10.7910/DVN/5OPIYU) · [Zenodo](https://zenodo.org/record/5579799)
-- **Designing Teacher Performance Pay (Tanzania)** — [Zenodo](https://doi.org/10.5281/zenodo.7411312)
+- **Designing Effective Teacher Performance Pay (Tanzania)** — [Zenodo](https://doi.org/10.5281/zenodo.7411312)
 - **Communal Property Rights and Deforestation** — [Harvard Dataverse](https://doi.org/10.7910/DVN/YMWIAR)
 - **Local Incentives and National Tax Evasion (Colombia)** — [Harvard Dataverse](https://doi.org/10.7910/DVN/NML0MG)
 - **Direct vs Indirect Management Training (Mexico)** — [Harvard Dataverse](https://doi.org/10.7910/DVN/7SDWNS)

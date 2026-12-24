@@ -14,7 +14,7 @@ aliases:
 ## Publications (peer-reviewed)
 
 ::: {.paper-head}
-### 1. [Inputs, Incentives, and Complementarities in Primary Education: Experimental Evidence from Tanzania](https://academic.oup.com/qje/article/134/3/1627/5479257)
+### 1. [Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania](https://academic.oup.com/qje/article/134/3/1627/5479257)
 
 [Abstract](#abs-1){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="abs-1" aria-expanded="false"} [BibTeX](#bib-1){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="bib-1" aria-expanded="false"}
 :::
@@ -196,7 +196,7 @@ Outsourcing the management of ninety-three randomly-selected government primary 
 :::
 
 ::: {.paper-head}
-### 8. [Designing Teacher Performance Pay Programs: Experimental Evidence from Tanzania](https://academic.oup.com/ej/advance-article/doi/10.1093/ej/uead010/7104061)
+### 8. [Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania](https://academic.oup.com/ej/advance-article/doi/10.1093/ej/uead010/7104061)
 
 [Abstract](#abs-8){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="abs-8" aria-expanded="false"} [BibTeX](#bib-8){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="bib-8" aria-expanded="false"}
 :::
@@ -212,7 +212,7 @@ We use a nationally representative field experiment in Tanzania to compare two t
 ::: {#bib-8 .collapse .paper-panel}
 ```bibtex
 @article{mbiti2023designing,
-  title={Designing teacher performance pay programs: Experimental evidence from Tanzania},
+  title={Designing effective teacher performance pay programs: Experimental evidence from Tanzania},
   author={Mbiti, Isaac and Romero, Mauricio and Schipper, Youdi},
   journal={The Economic Journal},
   volume={133}, number={653}, pages={1923--1955}, year={2023},
@@ -352,7 +352,7 @@ We use a panel survey of 19,000 primary-school-aged children in rural Tamil Nadu
 :::
 
 ::: {.paper-head}
-### 14. [Preventing School Dropout: Experimental Evidence from Guatemala](https://doi.org/10.1086/739022)
+### 14. [Preventing School Dropout at Scale: Experimental Evidence from Guatemala](https://doi.org/10.1086/739022)
 
 [Abstract](#abs-14){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="abs-14" aria-expanded="false"} [BibTeX](#bib-14){.paper-toggle role="button" data-bs-toggle="collapse" aria-controls="bib-14" aria-expanded="false"}
 :::
@@ -368,7 +368,7 @@ We evaluate a randomized dropout prevention program across 4,000 schools in Guat
 ::: {#bib-14 .collapse .paper-panel}
 ```bibtex
 @article{adelman2024preventing,
-  title={Preventing school dropout: Experimental evidence from Guatemala},
+  title={Preventing school dropout at scale: Experimental evidence from Guatemala},
   author={Adelman, Melissa and Haimovich, Francisco and Romero, Mauricio and Vazquez, Emmanuel},
   journal={Journal of Labor Economics}, note={Forthcoming}, year={2024}
 }
@@ -496,7 +496,7 @@ The rights of homosexuals and same-sex couples are currently the subject of deba
   author={Andrade-Rivas, Federico and Romero, Mauricio},
   journal={International Journal of Public Opinion Research},
   volume={29}, number={3}, pages={426--448}, year={2017},
-  doi={10.1093/ijpor/edw009}
+  doi={10.1093/ijpor/edw011}
 }
 ```
 :::

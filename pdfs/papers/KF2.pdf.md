@@ -1,5 +1,5 @@
 ---
-title: "Designing Teacher Performance Pay Programs: Experimental Evidence from Tanzania"
+title: "Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania"
 authors_and_venue: "with Isaac Mbiti and Youdi Schipper - Economic Journal 133(653), 2023"
 venue: "Economic Journal"
 year: 2023
