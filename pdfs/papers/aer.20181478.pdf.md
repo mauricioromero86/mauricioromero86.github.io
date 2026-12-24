@@ -244,14 +244,14 @@ TABLE 2—BALANCE: OBSERVABLE, TIME-INVARIANT SCHOOL AND STUDENT CHARACTERISTICS
 | Percent holds some classes outside             | 13.978<br>(34.864)  | 14.130<br>(35.024) | -0.152 (5.138)    | -0.000 $(5.094)$    |
 | Percent rural                                  | 79.570<br>(40.538)  | 80.435<br>(39.888) | -0.865<br>(5.913) | -0.361 (4.705)      |
 | Travel time to nearest bank (minutes)          | 75.129<br>(69.099)  | 68.043<br>(60.509) | 7.086<br>(9.547)  | 7.079<br>(8.774)    |
-| Panel B. Student characteristics (observation. | s = 3.508)          |                    |                   |                     |
+| Panel B. Student characteristics (observations = 3,508) | |                    |                   |                     |
 | Age in years                                   | 12.394<br>(2.848)   | 12.291<br>(2.935)  | 0.104<br>(0.169)  | 0.059<br>(0.112)    |
 | Percent male                                   | 54.949<br>(49.769)  | 56.146<br>(49.635) | -1.197 (2.041)    | -1.459 (1.247)      |
 | Wealth index                                   | -0.006<br>(1.529)   | 0.024<br>(1.536)   | -0.030<br>(0.140) | 0.011<br>(0.060)    |
 | Percent in top wealth quartile                 | 0.199<br>(0.399)    | 0.219<br>(0.413)   | -0.020<br>(0.026) | -0.018<br>(0.014)   |
 | Percent in bottom wealth quartile              | 0.267<br>(0.442)    | 0.284<br>(0.451)   | -0.017<br>(0.039) | -0.011<br>(0.019)   |
 | ECE before grade 1                             | 0.832<br>(0.374)    | 0.818<br>(0.386)   | 0.014<br>(0.025)  | 0.013<br>(0.017)    |
-| Panel C. Attrition in the second wave of data  | collection (observe | ations = 3.511     |                   |                     |
+| Panel C. Attrition in the second wave of data collection (observations = 3,511) | | |                   |                     |
 | Percent interviewed                            | 95.60<br>(20.52)    | 95.74<br>(20.20)   | -0.14 (0.64)      | -0.35 (0.44)        |
 
 Notes: The first wave of data was collected 2 to 8 weeks after the beginning of treatment; hence, the focus here is on time-invariant characteristics (some of these characteristics may vary in response to the program in the long run, but are time-invariant given the duration of our study). This table presents the mean and standard error of the mean (in parentheses) for the control (column 1) and treatment (column 2), as well as the difference between treatment and control (column 3), and the difference taking into account the randomization design (i.e., including pair fixed effects) in column 4. Panel A has two measures of school infrastructure: the first is a school infrastructure index made up of the first component in a principal component analysis of indicator variables for classrooms, staff room, student and adult latrines, library, playground, and an improved water source. The second is whether the school ever needs to hold classes outside due to lack of classrooms. There are two measures of school rurality. First, a binary variable and second, the time it takes to travel by motorcycle to the nearest bank. Panel B has student characteristics. The wealth index is the first component of a principal component analysis of indicator variables for whether the student's household has a television, radio, electricity, a refrigerator, a mattress, a motorcycle, a fan, and a phone. Panel C shows the attrition rate (proportion of students interviewed at the first round of data collection who we were able to interview in the second wave). Standard errors are clustered at the school level.
@@ -351,7 +351,7 @@ TABLE 4—ITT TREATMENT EFFECTS ON ENROLLMENT, ATTENDANCE, AND SELECTION
 |                                                | (24.52)          | (26.55)          | (3.81)         | (3.13)          |
 | Percent of students with disabilities          | 0.59             | 0.39             | 0.20           | 0.21            |
 |                                                | (1.16)           | (0.67)           | (0.14)         | (0.15)          |
-| Panel B. Student-level data (observations = 3  | 3.639)           |                  |                |                 |
+| Panel B. Student-level data (observations = 3,639) | |                  |                |                 |
 | Percent enrolled in the same school            | 80.50<br>(39.63) | 83.16<br>(37.43) | -2.66 (3.66)   | 0.71<br>(2.06)  |
 | Percent enrolled in school                     | 94.13            | 93.99            | 0.14           | 1.23            |
 |                                                | (23.52)          | (23.77)          | (1.33)         | (0.87)          |
@@ -558,10 +558,10 @@ TABLE 10—RAW (FULLY EXPERIMENTAL) TREATMENT EFFECTS BY PROVIDER
 
 <span id="page-27-0"></span>
 
-|                                                | BRAC             | Bridge           | MtM              | Omega            | Rising           |                  | Stella M         | YMCA             |
+|                                                | BRAC | Bridge | MtM | Omega | Rising | St. Child | Stella M | YMCA |
 |------------------------------------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
 |                                                | (1)              | (2)              | (3)              | (4)              | (5)              | (6)              | (7)              | (8)              |
-| Panel A. Student test scores (ITT)             | 0.10             | 0.26             | 0.10             |                  | 0.26             | 0.22             |                  | 0.50             |
+| Panel A. Student test scores (ITT) | | | | | | | | |
 | English (standard deviations)                  | 0.19<br>(0.10)   | 0.28<br>(0.09)   | 0.19<br>(0.22)   | -0.07 (0.11)     | 0.36<br>(0.24)   | 0.23<br>(0.13)   | -0.23 (0.23)     | 0.58<br>(0.26)   |
 | Math (standard deviations)                     | 0.09 (0.09)      | 0.39<br>(0.09)   | 0.18 (0.22)      | -0.06 (0.11)     | 0.42 (0.23)      | 0.28 (0.13)      | -0.17 (0.22)     | 0.27 (0.26)      |
 | Composite (standard deviations)                | 0.14<br>(0.09)   | 0.36<br>(0.09)   | 0.18<br>(0.22)   | -0.08 (0.11)     | 0.42<br>(0.23)   | 0.27<br>(0.13)   | -0.19 (0.22)     | 0.38<br>(0.26)   |
