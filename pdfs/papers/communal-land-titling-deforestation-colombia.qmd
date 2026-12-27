@@ -1,0 +1,109 @@
+---
+title: "Communal Property Rights and Deforestation"
+description: "Communal land titling in Colombia reduced deforestation, especially in small communities, and also in nearby areas outside the titles. Journal of Development Studies, 2021."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Communal Property Rights and Deforestation">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Saavedra, Santiago">
+      <meta name="citation_publication_date" content="2021/06">
+      <meta name="citation_journal_title" content="The Journal of Development Studies">
+      <meta name="citation_issn" content="0022-0388">
+      <meta name="citation_issn" content="1743-9140">
+      <meta name="citation_volume" content="57">
+      <meta name="citation_issue" content="6">
+      <meta name="citation_firstpage" content="1038">
+      <meta name="citation_lastpage" content="1052">
+      <meta name="citation_doi" content="10.1080/00220388.2020.1817394">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/communal-land-titling-deforestation-colombia.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/RomeroSaavedra_CommunalLands.pdf">
+      <meta name="citation_abstract" content="Almost a third of the world&#x27;s forest area is communally managed. In principle, this arrangement could lead to a &#x27;tragedy of the commons&#x27; and therefore more deforestation. But it may be easier to monitor outsiders&#x27; deforestation of land owned by a community rather than an individual. We present a theoretical framework to examine these trade-offs and empirically study the effect of communal titling on deforestation in Colombia. Our empirical approach uses a differences-in-discontinuities strategy that compares areas just outside and inside a title, before and after titling. We find that deforestation decreased in communal areas after titling, especially in small communities, which is consistent with the model&#x27;s predictions. We also find evidence of positive spillovers: titling reduced deforestation in nearby areas outside the title (and thus our estimates are a lower bound of the total effects of communal titling on deforestation).">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1080/00220388.2020.1817394",
+       "headline": "Communal Property Rights and Deforestation",
+       "name": "Communal Property Rights and Deforestation",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Santiago Saavedra"
+        }
+       ],
+       "datePublished": "2021-06",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Journal of Development Studies",
+        "issn": [
+         "0022-0388",
+         "1743-9140"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1080/00220388.2020.1817394"
+       },
+       "sameAs": "https://doi.org/10.1080/00220388.2020.1817394",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/communal-land-titling-deforestation-colombia.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/RomeroSaavedra_CommunalLands.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/RomeroSaavedra_CommunalLands.pdf.md"
+        }
+       ],
+       "abstract": "Almost a third of the world's forest area is communally managed. In principle, this arrangement could lead to a 'tragedy of the commons' and therefore more deforestation. But it may be easier to monitor outsiders' deforestation of land owned by a community rather than an individual. We present a theoretical framework to examine these trade-offs and empirically study the effect of communal titling on deforestation in Colombia. Our empirical approach uses a differences-in-discontinuities strategy that compares areas just outside and inside a title, before and after titling. We find that deforestation decreased in communal areas after titling, especially in small communities, which is consistent with the model's predictions. We also find evidence of positive spillovers: titling reduced deforestation in nearby areas outside the title (and thus our estimates are a lower bound of the total effects of communal titling on deforestation)."
+      }
+      </script>
+---
+
+**Mauricio Romero** and Santiago Saavedra
+
+## Abstract
+
+Almost a third of the world's forest area is communally managed. In principle, this arrangement could lead to a 'tragedy of the commons' and therefore more deforestation. But it may be easier to monitor outsiders' deforestation of land owned by a community rather than an individual. We present a theoretical framework to examine these trade-offs and empirically study the effect of communal titling on deforestation in Colombia. Our empirical approach uses a differences-in-discontinuities strategy that compares areas just outside and inside a title, before and after titling. We find that deforestation decreased in communal areas after titling, especially in small communities, which is consistent with the model's predictions. We also find evidence of positive spillovers: titling reduced deforestation in nearby areas outside the title (and thus our estimates are a lower bound of the total effects of communal titling on deforestation).
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/RomeroSaavedra_CommunalLands.pdf)
+- [Full text (Markdown)](/pdfs/papers/RomeroSaavedra_CommunalLands.pdf.md)
+- [Journal page](https://doi.org/10.1080/00220388.2020.1817394)
+- [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603337)
+- [Data and code](https://doi.org/10.7910/DVN/YMWIAR)
+
+## Cite
+
+Romero, M., & Saavedra, S. (2021). Communal Property Rights and Deforestation. *The Journal of Development Studies*, *57*(6), 1038–1052. <https://doi.org/10.1080/00220388.2020.1817394>
+
+```bibtex
+@article{romero2021communal,
+  title={Communal Property Rights and Deforestation},
+  author={Romero, Mauricio and Saavedra, Santiago},
+  journal={The Journal of Development Studies},
+  volume={57},
+  number={6},
+  pages={1038--1052},
+  year={2021},
+  doi={10.1080/00220388.2020.1817394}
+}
+```
+
+[All research papers](/research.qmd)

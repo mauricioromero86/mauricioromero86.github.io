@@ -1,0 +1,111 @@
+---
+title: "Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years"
+description: "Three years after Liberia outsourced 93 public schools, learning was 0.2 standard deviations higher and corporal punishment lower, but dropout was higher. Economic Journal, 2022."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Sandefur, Justin">
+      <meta name="citation_publication_date" content="2022/05">
+      <meta name="citation_journal_title" content="The Economic Journal">
+      <meta name="citation_issn" content="0013-0133">
+      <meta name="citation_issn" content="1468-0297">
+      <meta name="citation_volume" content="132">
+      <meta name="citation_issue" content="644">
+      <meta name="citation_firstpage" content="1600">
+      <meta name="citation_lastpage" content="1619">
+      <meta name="citation_doi" content="10.1093/ej/ueab087">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/outsourcing-schools-liberia-three-years.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/PSL_Endline_Short.pdf">
+      <meta name="citation_abstract" content="Outsourcing the management of ninety-three randomly-selected government primary schools in Liberia to eight private operators led to learning gains of 0.18 standard deviations after one year, but these effects plateaued in subsequent years (reaching 0.2 after three years). Beyond learning gains, the programme reduced corporal punishment (by 4.6 percentage points from a base of 51%), but increased dropout (by 3.3 percentage points from a base of 15%) and failed to reduce sexual abuse. Despite facing similar contracts and settings, some providers produced uniformly positive results, while others presented trade-offs between learning gains, access to education, child safety, and financial sustainability.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1093/ej/ueab087",
+       "headline": "Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years",
+       "name": "Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Justin Sandefur"
+        }
+       ],
+       "datePublished": "2022-05",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Economic Journal",
+        "issn": [
+         "0013-0133",
+         "1468-0297"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1093/ej/ueab087"
+       },
+       "sameAs": "https://doi.org/10.1093/ej/ueab087",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/outsourcing-schools-liberia-three-years.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/PSL_Endline_Short.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/PSL_Endline_Short.pdf.md"
+        }
+       ],
+       "abstract": "Outsourcing the management of ninety-three randomly-selected government primary schools in Liberia to eight private operators led to learning gains of 0.18 standard deviations after one year, but these effects plateaued in subsequent years (reaching 0.2 after three years). Beyond learning gains, the programme reduced corporal punishment (by 4.6 percentage points from a base of 51%), but increased dropout (by 3.3 percentage points from a base of 15%) and failed to reduce sexual abuse. Despite facing similar contracts and settings, some providers produced uniformly positive results, while others presented trade-offs between learning gains, access to education, child safety, and financial sustainability."
+      }
+      </script>
+---
+
+**Mauricio Romero** and Justin Sandefur
+
+## Abstract
+
+Outsourcing the management of ninety-three randomly-selected government primary schools in Liberia to eight private operators led to learning gains of 0.18 standard deviations after one year, but these effects plateaued in subsequent years (reaching 0.2 after three years). Beyond learning gains, the programme reduced corporal punishment (by 4.6 percentage points from a base of 51%), but increased dropout (by 3.3 percentage points from a base of 15%) and failed to reduce sexual abuse. Despite facing similar contracts and settings, some providers produced uniformly positive results, while others presented trade-offs between learning gains, access to education, child safety, and financial sustainability.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/PSL_Endline_Short.pdf)
+- [Full text (Markdown)](/pdfs/papers/PSL_Endline_Short.pdf.md)
+- [Journal page](https://doi.org/10.1093/ej/ueab087)
+- [Accepted manuscript on Zenodo](https://zenodo.org/records/25603393)
+- [Data and code](https://doi.org/10.7910/DVN/5OPIYU)
+- [Replication package](https://zenodo.org/record/5579799)
+- [Trial registration (AEARCT-0001501)](https://www.socialscienceregistry.org/trials/1501)
+
+## Cite
+
+Romero, M., & Sandefur, J. (2022). Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years. *The Economic Journal*, *132*(644), 1600–1619. <https://doi.org/10.1093/ej/ueab087>
+
+```bibtex
+@article{romero2022beyond,
+  title={Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years},
+  author={Romero, Mauricio and Sandefur, Justin},
+  journal={The Economic Journal},
+  volume={132},
+  number={644},
+  pages={1600--1619},
+  year={2022},
+  doi={10.1093/ej/ueab087}
+}
+```
+
+[All research papers](/research.qmd)

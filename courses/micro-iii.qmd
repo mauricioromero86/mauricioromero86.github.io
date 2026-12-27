@@ -4,6 +4,8 @@ description: "Advanced microeconomic theory: general equilibrium and game theory
 toc: true
 toc-location: right
 toc-depth: 3
+aliases:
+  - /teaching/microeconomia-3-201619/
 ---
 
 [← All teaching](../teaching.html)

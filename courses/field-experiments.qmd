@@ -4,6 +4,9 @@ description: "Graduate course on experimental methods in development economics: 
 toc: true
 toc-location: right
 toc-depth: 3
+aliases:
+  - /teaching/experimental-methods-in-development-research-2020/
+  - /teaching/experimental-methods-in-development-research--2020/
 ---
 
 [← All teaching](../teaching.html)

@@ -1,0 +1,114 @@
+---
+title: "Cross-Age Tutoring: Experimental Evidence from Kenya"
+description: "Randomized trial in Kenya: math tutoring by older students had a small positive effect on younger students’ math scores. English tutoring did not raise English scores. EDCC, 2022."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Cross-Age Tutoring: Experimental Evidence from Kenya">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Chen, Lisa">
+      <meta name="citation_author" content="Magari, Noriko">
+      <meta name="citation_publication_date" content="2022/04">
+      <meta name="citation_journal_title" content="Economic Development and Cultural Change">
+      <meta name="citation_issn" content="0013-0079">
+      <meta name="citation_issn" content="1539-2988">
+      <meta name="citation_volume" content="70">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="1133">
+      <meta name="citation_lastpage" content="1157">
+      <meta name="citation_doi" content="10.1086/713940">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/cross-age-tutoring-kenya.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/DraftYr2.pdf">
+      <meta name="citation_abstract" content="Tailoring teaching to students’ learning levels can improve learning outcomes in low-income countries. Cross-age tutoring, where older students tutor younger students, is a potential alternative for providing personalized instruction to younger students, though it comes at the cost of the older students’ time. We present results from a large experiment in Kenya in which schools were randomly assigned to implement either an English or a math tutoring program. Students in grades 3–7 tutored students in grades 1 and 2 and preschool. Math tutoring relative to English tutoring had a small positive effect (.063σ; p-value of .068) on math test scores. These results do not hold for English tutoring: relative to math tutoring, it had no positive effect on English test scores (we can rule out an effect greater than .074σ with 95% confidence). There is heterogeneity by students’ baseline learning levels: the effect was largest for students in the middle of the ability distribution (.13σ for students in the third quintile; p-value of .042), while the effect was close to zero for students with either very low or very high baseline learning levels. We do not find any effect (positive or negative) on tutors.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1086/713940",
+       "headline": "Cross-Age Tutoring: Experimental Evidence from Kenya",
+       "name": "Cross-Age Tutoring: Experimental Evidence from Kenya",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Lisa Chen"
+        },
+        {
+         "@type": "Person",
+         "name": "Noriko Magari"
+        }
+       ],
+       "datePublished": "2022-04",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Economic Development and Cultural Change",
+        "issn": [
+         "0013-0079",
+         "1539-2988"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1086/713940"
+       },
+       "sameAs": "https://doi.org/10.1086/713940",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/cross-age-tutoring-kenya.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/DraftYr2.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/DraftYr2.pdf.md"
+        }
+       ],
+       "abstract": "Tailoring teaching to students’ learning levels can improve learning outcomes in low-income countries. Cross-age tutoring, where older students tutor younger students, is a potential alternative for providing personalized instruction to younger students, though it comes at the cost of the older students’ time. We present results from a large experiment in Kenya in which schools were randomly assigned to implement either an English or a math tutoring program. Students in grades 3–7 tutored students in grades 1 and 2 and preschool. Math tutoring relative to English tutoring had a small positive effect (.063σ; p-value of .068) on math test scores. These results do not hold for English tutoring: relative to math tutoring, it had no positive effect on English test scores (we can rule out an effect greater than .074σ with 95% confidence). There is heterogeneity by students’ baseline learning levels: the effect was largest for students in the middle of the ability distribution (.13σ for students in the third quintile; p-value of .042), while the effect was close to zero for students with either very low or very high baseline learning levels. We do not find any effect (positive or negative) on tutors."
+      }
+      </script>
+---
+
+**Mauricio Romero**, Lisa Chen and Noriko Magari
+
+## Abstract
+
+Tailoring teaching to students’ learning levels can improve learning outcomes in low-income countries. Cross-age tutoring, where older students tutor younger students, is a potential alternative for providing personalized instruction to younger students, though it comes at the cost of the older students’ time. We present results from a large experiment in Kenya in which schools were randomly assigned to implement either an English or a math tutoring program. Students in grades 3–7 tutored students in grades 1 and 2 and preschool. Math tutoring relative to English tutoring had a small positive effect (.063σ; p-value of .068) on math test scores. These results do not hold for English tutoring: relative to math tutoring, it had no positive effect on English test scores (we can rule out an effect greater than .074σ with 95% confidence). There is heterogeneity by students’ baseline learning levels: the effect was largest for students in the middle of the ability distribution (.13σ for students in the third quintile; p-value of .042), while the effect was close to zero for students with either very low or very high baseline learning levels. We do not find any effect (positive or negative) on tutors.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/DraftYr2.pdf)
+- [Full text (Markdown)](/pdfs/papers/DraftYr2.pdf.md)
+- [Journal page](https://doi.org/10.1086/713940)
+- [Accepted manuscript on SocArXiv](https://osf.io/preprints/socarxiv/hpujt)
+- [Data and code](https://doi.org/10.7910/DVN/IGZJ2J)
+
+## Cite
+
+Romero, M., Chen, L., & Magari, N. (2022). Cross-Age Tutoring: Experimental Evidence from Kenya. *Economic Development and Cultural Change*, *70*(3), 1133–1157. <https://doi.org/10.1086/713940>
+
+```bibtex
+@article{romero2022crossage,
+  title={Cross-Age Tutoring: Experimental Evidence from Kenya},
+  author={Romero, Mauricio and Chen, Lisa and Magari, Noriko},
+  journal={Economic Development and Cultural Change},
+  volume={70},
+  number={3},
+  pages={1133--1157},
+  year={2022},
+  doi={10.1086/713940}
+}
+```
+
+[All research papers](/research.qmd)

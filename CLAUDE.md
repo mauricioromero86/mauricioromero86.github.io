@@ -75,8 +75,9 @@ text; the `.md` is what LLMs actually read. Each `.md` has YAML front matter
   have a `.pdf.md`). The Research page also shows a per-entry `[Markdown]` link as the on-page
   signal; `index.qmd` links the CV's Markdown twin.
 - **Committed, not CI-generated:** the `.md` and `llms.txt` are committed; the GitHub Action
-  only renders/publishes. Quarto copies `/pdfs/**` and root `/llms.txt` verbatim (they are not
-  in the `project: render:` list, so they are resources, not rendered inputs).
+  only renders/publishes. Root `/llms.txt` and everything in `/pdfs/papers/` are published
+  because `_quarto.yml` lists them under `project: resources:`. Quarto drops any other file that no
+  page links to, so keep those entries.
 - **Adding a paper:** the `add-publication` skill runs the converter, then
   `tools/add-md-links.py` (idempotent on-page `[Markdown]` links for papers whose `.pdf.md`
   exists) + `tools/gen-llms-txt.py`. Re-run the converter if a PDF is updated.

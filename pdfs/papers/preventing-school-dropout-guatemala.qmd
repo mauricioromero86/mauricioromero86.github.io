@@ -1,6 +1,6 @@
 ---
 title: "Preventing School Dropout at Scale: Experimental Evidence from Guatemala"
-description: "Journal of Labor Economics, 2025. Free full text, abstract, citation and links."
+description: "A low-cost program in Guatemala cut dropout between primary and secondary school by 1.2 percentage points, but the effect faded after two years. Journal of Labor Economics."
 toc: false
 search: false
 include-in-header:

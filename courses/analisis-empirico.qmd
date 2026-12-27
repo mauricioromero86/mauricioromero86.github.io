@@ -5,6 +5,7 @@ toc: true
 toc-location: right
 toc-depth: 3
 aliases:
+  - /teaching/seminario-de-analisis-empirico-primavera-2026/
   - /teaching/seminario-analisis-empirico-otono-2026/
 ---
 

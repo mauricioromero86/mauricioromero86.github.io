@@ -1,0 +1,95 @@
+---
+title: "The Benefit Incidence of School Vouchers: Evidence from Private Schools in India"
+description: "India reserves 25% of private school places for disadvantaged groups, but the benefits go disproportionately to better-off households. Accepted, Review of Economic Studies."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="The Benefit Incidence of School Vouchers: Evidence from Private Schools in India">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Singh, Abhijeet">
+      <meta name="citation_publication_date" content="2026/10/22">
+      <meta name="citation_journal_title" content="Review of Economic Studies">
+      <meta name="citation_issn" content="0034-6527">
+      <meta name="citation_issn" content="1467-937X">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/school-vouchers-private-schools-india.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/CG_RTE_Draft.pdf">
+      <meta name="citation_abstract" content="The incidence of redistributive policies is central to whether they meet their stated goals. We study this in the context of one of the world’s largest programs to improve social equity in schooling: a 25% quota in all Indian private schools for students from disadvantaged groups. We show that, although eligible groups are poorer than the state average, program benefits accrue disproportionately to better-off households: 7.4% of the program spending on tuition fees accrues to the bottom socioeconomic quintile, compared to 24.3% to the top quintile. This is consistent with selection within eligible groups at the application stage: program applicants are disproportionately drawn from more-educated and better-off households. Lottery-based estimates of the causal effect of receiving a quota seat show that three-quarters of lottery-winners would have attended a private school even without the voucher; the bulk of program spending is inframarginal for school choice. Finally, we use rich survey data to show that low application rates for poorer children reflect information constraints and application frictions. A randomized intervention providing information and application assistance substantially raises application rates but has similar estimated effects across socioeconomic groups. Our results illustrate how constraints facing potential applicants can make redistributive policies regressive in practice.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://mauricio-romero.com/pdfs/papers/school-vouchers-private-schools-india.html",
+       "headline": "The Benefit Incidence of School Vouchers: Evidence from Private Schools in India",
+       "name": "The Benefit Incidence of School Vouchers: Evidence from Private Schools in India",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Abhijeet Singh"
+        }
+       ],
+       "dateCreated": "2026-10-22",
+       "creativeWorkStatus": "Accepted",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Review of Economic Studies",
+        "issn": [
+         "0034-6527",
+         "1467-937X"
+        ]
+       },
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/school-vouchers-private-schools-india.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/CG_RTE_Draft.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/CG_RTE_Draft.pdf.md"
+        }
+       ],
+       "abstract": "The incidence of redistributive policies is central to whether they meet their stated goals. We study this in the context of one of the world’s largest programs to improve social equity in schooling: a 25% quota in all Indian private schools for students from disadvantaged groups. We show that, although eligible groups are poorer than the state average, program benefits accrue disproportionately to better-off households: 7.4% of the program spending on tuition fees accrues to the bottom socioeconomic quintile, compared to 24.3% to the top quintile. This is consistent with selection within eligible groups at the application stage: program applicants are disproportionately drawn from more-educated and better-off households. Lottery-based estimates of the causal effect of receiving a quota seat show that three-quarters of lottery-winners would have attended a private school even without the voucher; the bulk of program spending is inframarginal for school choice. Finally, we use rich survey data to show that low application rates for poorer children reflect information constraints and application frictions. A randomized intervention providing information and application assistance substantially raises application rates but has similar estimated effects across socioeconomic groups. Our results illustrate how constraints facing potential applicants can make redistributive policies regressive in practice."
+      }
+      </script>
+---
+
+**Mauricio Romero** and Abhijeet Singh
+
+## Abstract
+
+The incidence of redistributive policies is central to whether they meet their stated goals. We study this in the context of one of the world’s largest programs to improve social equity in schooling: a 25% quota in all Indian private schools for students from disadvantaged groups. We show that, although eligible groups are poorer than the state average, program benefits accrue disproportionately to better-off households: 7.4% of the program spending on tuition fees accrues to the bottom socioeconomic quintile, compared to 24.3% to the top quintile. This is consistent with selection within eligible groups at the application stage: program applicants are disproportionately drawn from more-educated and better-off households. Lottery-based estimates of the causal effect of receiving a quota seat show that three-quarters of lottery-winners would have attended a private school even without the voucher; the bulk of program spending is inframarginal for school choice. Finally, we use rich survey data to show that low application rates for poorer children reflect information constraints and application frictions. A randomized intervention providing information and application assistance substantially raises application rates but has similar estimated effects across socioeconomic groups. Our results illustrate how constraints facing potential applicants can make redistributive policies regressive in practice.
+
+## Read the paper
+
+- [Full text (PDF, October 2026 version)](/pdfs/papers/CG_RTE_Draft.pdf)
+- [Full text (Markdown)](/pdfs/papers/CG_RTE_Draft.pdf.md)
+- [RISE working paper](https://riseprogramme.org/publications/incidence-affirmative-action-evidence-quotas-private-schools-india)
+- [Trial registration (AEARCT-0010428)](https://www.socialscienceregistry.org/trials/10428)
+
+## Cite
+
+Romero, M., & Singh, A. (in press). The Benefit Incidence of School Vouchers: Evidence from Private Schools in India. *Review of Economic Studies*. <https://mauricio-romero.com/pdfs/papers/school-vouchers-private-schools-india.html>
+
+```bibtex
+@unpublished{romero2026benefit,
+  title={The Benefit Incidence of School Vouchers: Evidence from Private Schools in India},
+  author={Romero, Mauricio and Singh, Abhijeet},
+  note={Accepted, Review of Economic Studies},
+  year={2026},
+  url={https://mauricio-romero.com/pdfs/papers/school-vouchers-private-schools-india.html}
+}
+```
+
+[All research papers](/research.qmd)

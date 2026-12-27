@@ -1,0 +1,114 @@
+---
+title: "The Productivity of Public and Private Preschools (and Schools): Evidence from India"
+description: "In Tamil Nadu, India, children learn more in private preschools than in public ones, but private primary schools show no such advantage. Economic Journal, 2026."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="The Productivity of Public and Private Preschools (and Schools): Evidence from India">
+      <meta name="citation_author" content="Berg, Petter">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Singh, Abhijeet">
+      <meta name="citation_publication_date" content="2026/05">
+      <meta name="citation_journal_title" content="The Economic Journal">
+      <meta name="citation_issn" content="0013-0133">
+      <meta name="citation_issn" content="1468-0297">
+      <meta name="citation_volume" content="136">
+      <meta name="citation_issue" content="676">
+      <meta name="citation_firstpage" content="1254">
+      <meta name="citation_lastpage" content="1279">
+      <meta name="citation_doi" content="10.1093/ej/ueaf089">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/public-private-preschools-india.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/ueaf089.pdf">
+      <meta name="citation_abstract" content="We study the relative productivity of private and public institutions at the preschool and primary school levels using panel data from 215 villages in Tamil Nadu. Private preschools show higher test score value-added in math and language (0.59–0.74 standard deviations) and outperform government providers in nearly all villages. This productivity difference explains 60% of the socioeconomic test score gap before school entry. These results contrast starkly with primary schooling, where we find no evidence of a private-sector premium in math and negative effects in local language. Test score value-added is positively correlated between private and government options in a village, both at the preschool and primary school levels. Quality is also correlated across levels; villages with more productive primary schools also tend to have more productive preschools. Our findings inform debates on achieving universal foundational skills and highlight the need to improve the quality of preschools available to lower-income families.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1093/ej/ueaf089",
+       "headline": "The Productivity of Public and Private Preschools (and Schools): Evidence from India",
+       "name": "The Productivity of Public and Private Preschools (and Schools): Evidence from India",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Petter Berg"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Abhijeet Singh"
+        }
+       ],
+       "datePublished": "2026-05",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Economic Journal",
+        "issn": [
+         "0013-0133",
+         "1468-0297"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1093/ej/ueaf089"
+       },
+       "sameAs": "https://doi.org/10.1093/ej/ueaf089",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/public-private-preschools-india.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/ueaf089.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/ueaf089.pdf.md"
+        }
+       ],
+       "abstract": "We study the relative productivity of private and public institutions at the preschool and primary school levels using panel data from 215 villages in Tamil Nadu. Private preschools show higher test score value-added in math and language (0.59–0.74 standard deviations) and outperform government providers in nearly all villages. This productivity difference explains 60% of the socioeconomic test score gap before school entry. These results contrast starkly with primary schooling, where we find no evidence of a private-sector premium in math and negative effects in local language. Test score value-added is positively correlated between private and government options in a village, both at the preschool and primary school levels. Quality is also correlated across levels; villages with more productive primary schools also tend to have more productive preschools. Our findings inform debates on achieving universal foundational skills and highlight the need to improve the quality of preschools available to lower-income families."
+      }
+      </script>
+---
+
+Petter Berg, **Mauricio Romero** and Abhijeet Singh
+
+## Abstract
+
+We study the relative productivity of private and public institutions at the preschool and primary school levels using panel data from 215 villages in Tamil Nadu. Private preschools show higher test score value-added in math and language (0.59–0.74 standard deviations) and outperform government providers in nearly all villages. This productivity difference explains 60% of the socioeconomic test score gap before school entry. These results contrast starkly with primary schooling, where we find no evidence of a private-sector premium in math and negative effects in local language. Test score value-added is positively correlated between private and government options in a village, both at the preschool and primary school levels. Quality is also correlated across levels; villages with more productive primary schools also tend to have more productive preschools. Our findings inform debates on achieving universal foundational skills and highlight the need to improve the quality of preschools available to lower-income families.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/ueaf089.pdf)
+- [Full text (Markdown)](/pdfs/papers/ueaf089.pdf.md)
+- [Journal page](https://doi.org/10.1093/ej/ueaf089)
+- [Published version on Zenodo](https://zenodo.org/records/25603470)
+- [Data and code](https://doi.org/10.5281/zenodo.17119441)
+
+## Cite
+
+Berg, P., Romero, M., & Singh, A. (2026). The Productivity of Public and Private Preschools (and Schools): Evidence from India. *The Economic Journal*, *136*(676), 1254–1279. <https://doi.org/10.1093/ej/ueaf089>
+
+```bibtex
+@article{berg2026productivity,
+  title={The Productivity of Public and Private Preschools (and Schools): Evidence from India},
+  author={Berg, Petter and Romero, Mauricio and Singh, Abhijeet},
+  journal={The Economic Journal},
+  volume={136},
+  number={676},
+  pages={1254--1279},
+  year={2026},
+  doi={10.1093/ej/ueaf089}
+}
+```
+
+[All research papers](/research.qmd)

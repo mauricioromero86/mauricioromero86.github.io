@@ -1,0 +1,114 @@
+---
+title: "COVID-19 Learning Loss and Recovery: Panel Data Evidence from India"
+description: "Children in rural Tamil Nadu had large learning losses after COVID-19 school closures, and made up two-thirds within six months of reopening. Journal of Human Resources, 2026."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="COVID-19 Learning Loss and Recovery: Panel Data Evidence from India">
+      <meta name="citation_author" content="Singh, Abhijeet">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Muralidharan, Karthik">
+      <meta name="citation_publication_date" content="2026/09">
+      <meta name="citation_journal_title" content="Journal of Human Resources">
+      <meta name="citation_issn" content="0022-166X">
+      <meta name="citation_issn" content="1548-8004">
+      <meta name="citation_volume" content="61">
+      <meta name="citation_issue" content="5">
+      <meta name="citation_firstpage" content="1499">
+      <meta name="citation_lastpage" content="1535">
+      <meta name="citation_doi" content="10.3368/jhr.0723-13025R2">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/covid-learning-loss-recovery-india.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/Forthcoming_JHR_TNLL.pdf">
+      <meta name="citation_abstract" content="We use a panel survey of 19,000 primary-school-aged children in rural Tamil Nadu to study &#x27;learning loss&#x27; after COVID-19-induced school closures, and the pace of recovery after schools reopened. Students tested in December 2021 (18 months after school closures) displayed learning deficits of 0.73 standard deviations in math and 0.34 in language compared to identically-aged students in the same villages in 2019. Two-thirds of this deficit was made up within 6 months after schools reopened. Further, while learning loss was regressive, recovery was progressive. A government-run after-school remediation program contributed 24% of the cohort-level recovery, likely aiding the progressive recovery.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.3368/jhr.0723-13025R2",
+       "headline": "COVID-19 Learning Loss and Recovery: Panel Data Evidence from India",
+       "name": "COVID-19 Learning Loss and Recovery: Panel Data Evidence from India",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Abhijeet Singh"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Karthik Muralidharan"
+        }
+       ],
+       "datePublished": "2026-09",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Journal of Human Resources",
+        "issn": [
+         "0022-166X",
+         "1548-8004"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.3368/jhr.0723-13025R2"
+       },
+       "sameAs": "https://doi.org/10.3368/jhr.0723-13025R2",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/covid-learning-loss-recovery-india.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/Forthcoming_JHR_TNLL.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/Forthcoming_JHR_TNLL.pdf.md"
+        }
+       ],
+       "abstract": "We use a panel survey of 19,000 primary-school-aged children in rural Tamil Nadu to study 'learning loss' after COVID-19-induced school closures, and the pace of recovery after schools reopened. Students tested in December 2021 (18 months after school closures) displayed learning deficits of 0.73 standard deviations in math and 0.34 in language compared to identically-aged students in the same villages in 2019. Two-thirds of this deficit was made up within 6 months after schools reopened. Further, while learning loss was regressive, recovery was progressive. A government-run after-school remediation program contributed 24% of the cohort-level recovery, likely aiding the progressive recovery."
+      }
+      </script>
+---
+
+Abhijeet Singh, **Mauricio Romero** and Karthik Muralidharan
+
+## Abstract
+
+We use a panel survey of 19,000 primary-school-aged children in rural Tamil Nadu to study 'learning loss' after COVID-19-induced school closures, and the pace of recovery after schools reopened. Students tested in December 2021 (18 months after school closures) displayed learning deficits of 0.73 standard deviations in math and 0.34 in language compared to identically-aged students in the same villages in 2019. Two-thirds of this deficit was made up within 6 months after schools reopened. Further, while learning loss was regressive, recovery was progressive. A government-run after-school remediation program contributed 24% of the cohort-level recovery, likely aiding the progressive recovery.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/Forthcoming_JHR_TNLL.pdf)
+- [Full text (Markdown)](/pdfs/papers/Forthcoming_JHR_TNLL.pdf.md)
+- [Journal page](https://doi.org/10.3368/jhr.0723-13025R2)
+- [NBER Working Paper 30552](https://www.nber.org/papers/w30552)
+- [Data and code](https://doi.org/10.7910/DVN/XGY7CV)
+
+## Cite
+
+Singh, A., Romero, M., & Muralidharan, K. (2026). COVID-19 Learning Loss and Recovery: Panel Data Evidence from India. *Journal of Human Resources*, *61*(5), 1499–1535. <https://doi.org/10.3368/jhr.0723-13025R2>
+
+```bibtex
+@article{singh2026covid,
+  title={COVID-19 Learning Loss and Recovery: Panel Data Evidence from India},
+  author={Singh, Abhijeet and Romero, Mauricio and Muralidharan, Karthik},
+  journal={Journal of Human Resources},
+  volume={61},
+  number={5},
+  pages={1499--1535},
+  year={2026},
+  doi={10.3368/jhr.0723-13025R2}
+}
+```
+
+[All research papers](/research.qmd)

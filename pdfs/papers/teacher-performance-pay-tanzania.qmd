@@ -1,0 +1,116 @@
+---
+title: "Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania"
+description: "Field experiment in Tanzania: two teacher performance pay systems both raised test scores, and the simpler one was more cost-effective. Economic Journal, 2023."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania">
+      <meta name="citation_author" content="Mbiti, Isaac">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Schipper, Youdi">
+      <meta name="citation_publication_date" content="2023/06">
+      <meta name="citation_journal_title" content="The Economic Journal">
+      <meta name="citation_issn" content="0013-0133">
+      <meta name="citation_issn" content="1468-0297">
+      <meta name="citation_volume" content="133">
+      <meta name="citation_issue" content="653">
+      <meta name="citation_firstpage" content="1968">
+      <meta name="citation_lastpage" content="2000">
+      <meta name="citation_doi" content="10.1093/ej/uead010">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/teacher-performance-pay-tanzania.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/KF2.pdf">
+      <meta name="citation_abstract" content="We use a nationally representative field experiment in Tanzania to compare two teacher performance pay systems in public primary schools: a &#x27;pay-for-percentile&#x27; system (a rank-order tournament) and a &#x27;levels&#x27; system that features multiple proficiency thresholds. Pay for percentile can potentially induce socially optimal effort among teachers, while levels systems can encourage teachers to focus on students near passing thresholds. Despite the theoretical advantage of the tournament system, we find that both systems improved student test scores across the distribution of initial learning levels after two years. However, the levels system is easier to implement and is more cost effective.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1093/ej/uead010",
+       "headline": "Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania",
+       "name": "Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Isaac Mbiti"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Youdi Schipper"
+        }
+       ],
+       "datePublished": "2023-06",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Economic Journal",
+        "issn": [
+         "0013-0133",
+         "1468-0297"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1093/ej/uead010"
+       },
+       "sameAs": "https://doi.org/10.1093/ej/uead010",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/teacher-performance-pay-tanzania.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/KF2.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/KF2.pdf.md"
+        }
+       ],
+       "abstract": "We use a nationally representative field experiment in Tanzania to compare two teacher performance pay systems in public primary schools: a 'pay-for-percentile' system (a rank-order tournament) and a 'levels' system that features multiple proficiency thresholds. Pay for percentile can potentially induce socially optimal effort among teachers, while levels systems can encourage teachers to focus on students near passing thresholds. Despite the theoretical advantage of the tournament system, we find that both systems improved student test scores across the distribution of initial learning levels after two years. However, the levels system is easier to implement and is more cost effective."
+      }
+      </script>
+---
+
+Isaac Mbiti, **Mauricio Romero** and Youdi Schipper
+
+## Abstract
+
+We use a nationally representative field experiment in Tanzania to compare two teacher performance pay systems in public primary schools: a 'pay-for-percentile' system (a rank-order tournament) and a 'levels' system that features multiple proficiency thresholds. Pay for percentile can potentially induce socially optimal effort among teachers, while levels systems can encourage teachers to focus on students near passing thresholds. Despite the theoretical advantage of the tournament system, we find that both systems improved student test scores across the distribution of initial learning levels after two years. However, the levels system is easier to implement and is more cost effective.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/KF2.pdf)
+- [Full text (Markdown)](/pdfs/papers/KF2.pdf.md)
+- [Journal page](https://doi.org/10.1093/ej/uead010)
+- [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25607487)
+- [NBER Working Paper 25903](https://www.nber.org/papers/w25903)
+- [Data and code](https://doi.org/10.5281/zenodo.7411312)
+- [Trial registration (AEARCT-0001009)](https://www.socialscienceregistry.org/trials/1009)
+
+## Cite
+
+Mbiti, I., Romero, M., & Schipper, Y. (2023). Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania. *The Economic Journal*, *133*(653), 1968–2000. <https://doi.org/10.1093/ej/uead010>
+
+```bibtex
+@article{mbiti2023designing,
+  title={Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania},
+  author={Mbiti, Isaac and Romero, Mauricio and Schipper, Youdi},
+  journal={The Economic Journal},
+  volume={133},
+  number={653},
+  pages={1968--2000},
+  year={2023},
+  doi={10.1093/ej/uead010}
+}
+```
+
+[All research papers](/research.qmd)

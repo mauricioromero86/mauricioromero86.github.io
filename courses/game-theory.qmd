@@ -4,6 +4,9 @@ description: "Game theory: static and dynamic games, Nash and subgame-perfect eq
 toc: true
 toc-location: right
 toc-depth: 3
+aliases:
+  - /teaching/teoria-de-juegos-201319/
+  - /teaching/teoria-de-juegos-2014-19/
 ---
 
 [← All teaching](../teaching.html)

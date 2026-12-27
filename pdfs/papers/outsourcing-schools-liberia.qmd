@@ -1,0 +1,115 @@
+---
+title: "Outsourcing Education: Experimental Evidence from Liberia"
+description: "Private management of 93 public schools in Liberia raised test scores by 0.18 standard deviations in a year, but some providers behaved in potentially harmful ways. American Economic Review, 2020."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Outsourcing Education: Experimental Evidence from Liberia">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Sandefur, Justin">
+      <meta name="citation_author" content="Sandholtz, Wayne Aaron">
+      <meta name="citation_publication_date" content="2020/02">
+      <meta name="citation_journal_title" content="American Economic Review">
+      <meta name="citation_issn" content="0002-8282">
+      <meta name="citation_issn" content="1944-7981">
+      <meta name="citation_volume" content="110">
+      <meta name="citation_issue" content="2">
+      <meta name="citation_firstpage" content="364">
+      <meta name="citation_lastpage" content="400">
+      <meta name="citation_doi" content="10.1257/aer.20181478">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/outsourcing-schools-liberia.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/aer.20181478.pdf">
+      <meta name="citation_abstract" content="In 2016, the Liberian government delegated management of 93 randomly selected public schools to private providers. Providers received US$50 per pupil, on top of US$50 per pupil annual expenditure in control schools. After one academic year, students in outsourced schools scored 0.18 standard deviations higher in English and mathematics. We do not find heterogeneity in learning gains or enrollment by student characteristics, but there is significant heterogeneity across providers. While outsourcing appears to be a cost-effective way to use new resources to improve test scores, some providers engaged in unforeseen and potentially harmful behavior, complicating any assessment of welfare gains.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1257/aer.20181478",
+       "headline": "Outsourcing Education: Experimental Evidence from Liberia",
+       "name": "Outsourcing Education: Experimental Evidence from Liberia",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Justin Sandefur"
+        },
+        {
+         "@type": "Person",
+         "name": "Wayne Aaron Sandholtz"
+        }
+       ],
+       "datePublished": "2020-02",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "American Economic Review",
+        "issn": [
+         "0002-8282",
+         "1944-7981"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1257/aer.20181478"
+       },
+       "sameAs": "https://doi.org/10.1257/aer.20181478",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/outsourcing-schools-liberia.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/aer.20181478.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/aer.20181478.pdf.md"
+        }
+       ],
+       "abstract": "In 2016, the Liberian government delegated management of 93 randomly selected public schools to private providers. Providers received US$50 per pupil, on top of US$50 per pupil annual expenditure in control schools. After one academic year, students in outsourced schools scored 0.18 standard deviations higher in English and mathematics. We do not find heterogeneity in learning gains or enrollment by student characteristics, but there is significant heterogeneity across providers. While outsourcing appears to be a cost-effective way to use new resources to improve test scores, some providers engaged in unforeseen and potentially harmful behavior, complicating any assessment of welfare gains."
+      }
+      </script>
+---
+
+**Mauricio Romero**, Justin Sandefur and Wayne Aaron Sandholtz
+
+## Abstract
+
+In 2016, the Liberian government delegated management of 93 randomly selected public schools to private providers. Providers received US\$50 per pupil, on top of US\$50 per pupil annual expenditure in control schools. After one academic year, students in outsourced schools scored 0.18 standard deviations higher in English and mathematics. We do not find heterogeneity in learning gains or enrollment by student characteristics, but there is significant heterogeneity across providers. While outsourcing appears to be a cost-effective way to use new resources to improve test scores, some providers engaged in unforeseen and potentially harmful behavior, complicating any assessment of welfare gains.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/aer.20181478.pdf)
+- [Full text (Markdown)](/pdfs/papers/aer.20181478.pdf.md)
+- [Journal page](https://doi.org/10.1257/aer.20181478)
+- [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603339)
+- [Data and code](https://doi.org/10.7910/DVN/5OPIYU)
+- [Trial registration (AEARCT-0001501)](https://www.socialscienceregistry.org/trials/1501)
+
+## Cite
+
+Romero, M., Sandefur, J., & Sandholtz, W. A. (2020). Outsourcing Education: Experimental Evidence from Liberia. *American Economic Review*, *110*(2), 364–400. <https://doi.org/10.1257/aer.20181478>
+
+```bibtex
+@article{romero2020outsourcing,
+  title={Outsourcing Education: Experimental Evidence from Liberia},
+  author={Romero, Mauricio and Sandefur, Justin and Sandholtz, Wayne Aaron},
+  journal={American Economic Review},
+  volume={110},
+  number={2},
+  pages={364--400},
+  year={2020},
+  doi={10.1257/aer.20181478}
+}
+```
+
+[All research papers](/research.qmd)

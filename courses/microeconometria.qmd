@@ -5,6 +5,10 @@ toc: true
 toc-location: right
 toc-depth: 3
 aliases:
+  - /teaching/microeconometria-aplicada-otono-2020/
+  - /teaching/microeconometria-aplicada-otono-2021/
+  - /teaching/microeconometria-aplicada-spring-2023/
+  - /teaching/inferencia-causal-otono-2025/
   - /teaching/inferencia-causal-otono-2026/
 ---
 

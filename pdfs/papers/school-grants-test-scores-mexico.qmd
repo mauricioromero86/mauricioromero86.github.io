@@ -1,0 +1,122 @@
+---
+title: "The Effect of School Grants on Test Scores: Experimental Evidence from Mexico"
+description: "Randomized trial in 200 public primary schools in Puebla, Mexico: cash grants to schools had no impact on student test scores. Economica, 2024."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="The Effect of School Grants on Test Scores: Experimental Evidence from Mexico">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Bedoya, Juan">
+      <meta name="citation_author" content="Yanez-Pagans, Monica">
+      <meta name="citation_author" content="Silveyra, Marcela">
+      <meta name="citation_author" content="de Hoyos, Rafael">
+      <meta name="citation_publication_date" content="2024/07">
+      <meta name="citation_journal_title" content="Economica">
+      <meta name="citation_issn" content="0013-0427">
+      <meta name="citation_issn" content="1468-0335">
+      <meta name="citation_volume" content="91">
+      <meta name="citation_issue" content="363">
+      <meta name="citation_firstpage" content="980">
+      <meta name="citation_lastpage" content="995">
+      <meta name="citation_doi" content="10.1111/ecca.12523">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/school-grants-test-scores-mexico.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/Grants_Test_Scores_Mexico.pdf">
+      <meta name="citation_abstract" content="We use a randomized experiment (across 200 public primary schools in Puebla, Mexico) to study the impact of providing schools with cash grants on student test scores. Treated schools received on average 16 USD per student each year for two years, an increase of 20% in public spending per child, after teacher salaries. Overall, the grants had no impact on student test scores. Lack of a treatment effect does not seem to be driven by poor implementation or a substitution away from other inputs (e.g. household expenditure).">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1111/ecca.12523",
+       "headline": "The Effect of School Grants on Test Scores: Experimental Evidence from Mexico",
+       "name": "The Effect of School Grants on Test Scores: Experimental Evidence from Mexico",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Juan Bedoya"
+        },
+        {
+         "@type": "Person",
+         "name": "Monica Yanez-Pagans"
+        },
+        {
+         "@type": "Person",
+         "name": "Marcela Silveyra"
+        },
+        {
+         "@type": "Person",
+         "name": "Rafael de Hoyos"
+        }
+       ],
+       "datePublished": "2024-07",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "Economica",
+        "issn": [
+         "0013-0427",
+         "1468-0335"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1111/ecca.12523"
+       },
+       "sameAs": "https://doi.org/10.1111/ecca.12523",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/school-grants-test-scores-mexico.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/Grants_Test_Scores_Mexico.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/Grants_Test_Scores_Mexico.pdf.md"
+        }
+       ],
+       "abstract": "We use a randomized experiment (across 200 public primary schools in Puebla, Mexico) to study the impact of providing schools with cash grants on student test scores. Treated schools received on average 16 USD per student each year for two years, an increase of 20% in public spending per child, after teacher salaries. Overall, the grants had no impact on student test scores. Lack of a treatment effect does not seem to be driven by poor implementation or a substitution away from other inputs (e.g. household expenditure)."
+      }
+      </script>
+---
+
+**Mauricio Romero**, Juan Bedoya, Monica Yanez-Pagans, Marcela Silveyra and Rafael de Hoyos
+
+## Abstract
+
+We use a randomized experiment (across 200 public primary schools in Puebla, Mexico) to study the impact of providing schools with cash grants on student test scores. Treated schools received on average 16 USD per student each year for two years, an increase of 20% in public spending per child, after teacher salaries. Overall, the grants had no impact on student test scores. Lack of a treatment effect does not seem to be driven by poor implementation or a substitution away from other inputs (e.g. household expenditure).
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/Grants_Test_Scores_Mexico.pdf)
+- [Full text (Markdown)](/pdfs/papers/Grants_Test_Scores_Mexico.pdf.md)
+- [Journal page](https://doi.org/10.1111/ecca.12523)
+
+## Cite
+
+Romero, M., Bedoya, J., Yanez-Pagans, M., Silveyra, M., & de Hoyos, R. (2024). The Effect of School Grants on Test Scores: Experimental Evidence from Mexico. *Economica*, *91*(363), 980–995. <https://doi.org/10.1111/ecca.12523>
+
+```bibtex
+@article{romero2024effect,
+  title={The Effect of School Grants on Test Scores: Experimental Evidence from Mexico},
+  author={Romero, Mauricio and Bedoya, Juan and Yanez-Pagans, Monica and Silveyra, Marcela and de Hoyos, Rafael},
+  journal={Economica},
+  volume={91},
+  number={363},
+  pages={980--995},
+  year={2024},
+  doi={10.1111/ecca.12523}
+}
+```
+
+[All research papers](/research.qmd)

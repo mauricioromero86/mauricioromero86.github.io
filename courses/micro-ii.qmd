@@ -4,6 +4,8 @@ description: "Intermediate microeconomics: consumer and producer theory, market 
 toc: true
 toc-location: right
 toc-depth: 3
+aliases:
+  - /teaching/microeconomia-ii-201819/
 ---
 
 [← All teaching](../teaching.html)

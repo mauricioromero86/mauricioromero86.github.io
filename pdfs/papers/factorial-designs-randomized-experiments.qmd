@@ -1,0 +1,116 @@
+---
+title: "Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments"
+description: "Of 27 factorial experiments in top journals, 19 ignored interactions. Including them, over half of their results lose significance. Review of Economics and Statistics, 2025."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments">
+      <meta name="citation_author" content="Muralidharan, Karthik">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Wüthrich, Kaspar">
+      <meta name="citation_publication_date" content="2025/05">
+      <meta name="citation_journal_title" content="The Review of Economics and Statistics">
+      <meta name="citation_issn" content="0034-6535">
+      <meta name="citation_issn" content="1530-9142">
+      <meta name="citation_volume" content="107">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="589">
+      <meta name="citation_lastpage" content="604">
+      <meta name="citation_doi" content="10.1162/rest_a_01317">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/factorial-designs-randomized-experiments.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/rest_a_01317.pdf">
+      <meta name="citation_abstract" content="Factorial designs are widely used to study multiple treatments in one experiment. While t-tests using a fully-saturated &quot;long&quot; model provide valid inferences, &quot;short&quot; model t-tests (that ignore interactions) yield higher power if interactions are zero, but incorrect inferences otherwise. Of 27 factorial experiments published in top-5 journals (2007–2017), 19 use the short model. After including interactions, over half of their results lose significance. Based on recent econometric advances, we show that power improvements over the long model are possible. We provide practical guidance for the design of new experiments and the analysis of completed experiments.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1162/rest_a_01317",
+       "headline": "Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments",
+       "name": "Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Karthik Muralidharan"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Kaspar Wüthrich"
+        }
+       ],
+       "datePublished": "2025-05",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Review of Economics and Statistics",
+        "issn": [
+         "0034-6535",
+         "1530-9142"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1162/rest_a_01317"
+       },
+       "sameAs": "https://doi.org/10.1162/rest_a_01317",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/factorial-designs-randomized-experiments.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/rest_a_01317.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/rest_a_01317.pdf.md"
+        }
+       ],
+       "abstract": "Factorial designs are widely used to study multiple treatments in one experiment. While t-tests using a fully-saturated \"long\" model provide valid inferences, \"short\" model t-tests (that ignore interactions) yield higher power if interactions are zero, but incorrect inferences otherwise. Of 27 factorial experiments published in top-5 journals (2007–2017), 19 use the short model. After including interactions, over half of their results lose significance. Based on recent econometric advances, we show that power improvements over the long model are possible. We provide practical guidance for the design of new experiments and the analysis of completed experiments."
+      }
+      </script>
+---
+
+Karthik Muralidharan, **Mauricio Romero** and Kaspar Wüthrich
+
+## Abstract
+
+Factorial designs are widely used to study multiple treatments in one experiment. While t-tests using a fully-saturated "long" model provide valid inferences, "short" model t-tests (that ignore interactions) yield higher power if interactions are zero, but incorrect inferences otherwise. Of 27 factorial experiments published in top-5 journals (2007–2017), 19 use the short model. After including interactions, over half of their results lose significance. Based on recent econometric advances, we show that power improvements over the long model are possible. We provide practical guidance for the design of new experiments and the analysis of completed experiments.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/rest_a_01317.pdf)
+- [Full text (Markdown)](/pdfs/papers/rest_a_01317.pdf.md)
+- [Journal page](https://doi.org/10.1162/rest_a_01317)
+- [Final manuscript (PDF)](/pdfs/papers/Forthcoming_ReStat_CrossCuts.pdf)
+- [Online appendix (PDF)](/pdfs/papers/Appendix_crosscuts.pdf)
+- [NBER Working Paper 26562](https://www.nber.org/papers/w26562)
+- [Data and code](https://doi.org/10.7910/DVN/XG6U9H)
+
+## Cite
+
+Muralidharan, K., Romero, M., & Wüthrich, K. (2025). Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments. *The Review of Economics and Statistics*, *107*(3), 589–604. <https://doi.org/10.1162/rest_a_01317>
+
+```bibtex
+@article{muralidharan2025factorial,
+  title={Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments},
+  author={Muralidharan, Karthik and Romero, Mauricio and Wüthrich, Kaspar},
+  journal={The Review of Economics and Statistics},
+  volume={107},
+  number={3},
+  pages={589--604},
+  year={2025},
+  doi={10.1162/rest_a_01317}
+}
+```
+
+[All research papers](/research.qmd)

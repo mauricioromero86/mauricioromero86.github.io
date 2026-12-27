@@ -1,6 +1,6 @@
 ---
 title: "How to make replication the norm"
-description: "Nature, 2018. Free full text, summary, citation and links."
+description: "The publishing system builds in resistance to replication. The authors surveyed economics journals to find out how to fix it. Comment in Nature, 2018."
 toc: false
 search: false
 include-in-header:

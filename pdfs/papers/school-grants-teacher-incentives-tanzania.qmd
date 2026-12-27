@@ -1,0 +1,131 @@
+---
+title: "Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania"
+description: "Randomized trial in 350 Tanzanian schools: grants alone did not raise test scores, but grants combined with teacher incentives did. Quarterly Journal of Economics, 2019."
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <meta name="citation_title" content="Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania">
+      <meta name="citation_author" content="Mbiti, Isaac">
+      <meta name="citation_author" content="Muralidharan, Karthik">
+      <meta name="citation_author" content="Romero, Mauricio">
+      <meta name="citation_author" content="Schipper, Youdi">
+      <meta name="citation_author" content="Manda, Constantine">
+      <meta name="citation_author" content="Rajani, Rakesh">
+      <meta name="citation_publication_date" content="2019/08">
+      <meta name="citation_journal_title" content="The Quarterly Journal of Economics">
+      <meta name="citation_issn" content="0033-5533">
+      <meta name="citation_issn" content="1531-4650">
+      <meta name="citation_volume" content="134">
+      <meta name="citation_issue" content="3">
+      <meta name="citation_firstpage" content="1627">
+      <meta name="citation_lastpage" content="1673">
+      <meta name="citation_doi" content="10.1093/qje/qjz010">
+      <meta name="citation_language" content="en">
+      <meta name="citation_abstract_html_url" content="https://mauricio-romero.com/pdfs/papers/school-grants-teacher-incentives-tanzania.html">
+      <meta name="citation_pdf_url" content="https://mauricio-romero.com/pdfs/papers/2019_QJE_Complementarities.pdf">
+      <meta name="citation_abstract" content="We present results from a large-scale randomized experiment across 350 schools in Tanzania that studied the impact of providing schools with (i) unconditional grants, (ii) teacher incentives based on student performance, and (iii) both of the above. After two years, we find (i) no impact on student test scores from providing school grants, (ii) some evidence of positive effects from teacher incentives, and (iii) significant positive effects from providing both programs. Most important, we find strong evidence of complementarities between the programs, with the effect of joint provision being significantly greater than the sum of the individual effects. Our results suggest that combining spending on school inputs (the default policy) with improved teacher incentives could substantially increase the cost-effectiveness of public spending on education.">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "ScholarlyArticle",
+       "@id": "https://doi.org/10.1093/qje/qjz010",
+       "headline": "Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania",
+       "name": "Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania",
+       "author": [
+        {
+         "@type": "Person",
+         "name": "Isaac Mbiti"
+        },
+        {
+         "@type": "Person",
+         "name": "Karthik Muralidharan"
+        },
+        {
+         "@type": "Person",
+         "name": "Mauricio Romero",
+         "@id": "https://mauricio-romero.com/#person",
+         "sameAs": "https://orcid.org/0000-0003-4652-593X"
+        },
+        {
+         "@type": "Person",
+         "name": "Youdi Schipper"
+        },
+        {
+         "@type": "Person",
+         "name": "Constantine Manda"
+        },
+        {
+         "@type": "Person",
+         "name": "Rakesh Rajani"
+        }
+       ],
+       "datePublished": "2019-08",
+       "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Quarterly Journal of Economics",
+        "issn": [
+         "0033-5533",
+         "1531-4650"
+        ]
+       },
+       "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1093/qje/qjz010"
+       },
+       "sameAs": "https://doi.org/10.1093/qje/qjz010",
+       "mainEntityOfPage": "https://mauricio-romero.com/pdfs/papers/school-grants-teacher-incentives-tanzania.html",
+       "isAccessibleForFree": true,
+       "inLanguage": "en",
+       "encoding": [
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "application/pdf",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/2019_QJE_Complementarities.pdf"
+        },
+        {
+         "@type": "MediaObject",
+         "encodingFormat": "text/markdown",
+         "contentUrl": "https://mauricio-romero.com/pdfs/papers/2019_QJE_Complementarities.pdf.md"
+        }
+       ],
+       "abstract": "We present results from a large-scale randomized experiment across 350 schools in Tanzania that studied the impact of providing schools with (i) unconditional grants, (ii) teacher incentives based on student performance, and (iii) both of the above. After two years, we find (i) no impact on student test scores from providing school grants, (ii) some evidence of positive effects from teacher incentives, and (iii) significant positive effects from providing both programs. Most important, we find strong evidence of complementarities between the programs, with the effect of joint provision being significantly greater than the sum of the individual effects. Our results suggest that combining spending on school inputs (the default policy) with improved teacher incentives could substantially increase the cost-effectiveness of public spending on education."
+      }
+      </script>
+---
+
+Isaac Mbiti, Karthik Muralidharan, **Mauricio Romero**, Youdi Schipper, Constantine Manda and Rakesh Rajani
+
+## Abstract
+
+We present results from a large-scale randomized experiment across 350 schools in Tanzania that studied the impact of providing schools with (i) unconditional grants, (ii) teacher incentives based on student performance, and (iii) both of the above. After two years, we find (i) no impact on student test scores from providing school grants, (ii) some evidence of positive effects from teacher incentives, and (iii) significant positive effects from providing both programs. Most important, we find strong evidence of complementarities between the programs, with the effect of joint provision being significantly greater than the sum of the individual effects. Our results suggest that combining spending on school inputs (the default policy) with improved teacher incentives could substantially increase the cost-effectiveness of public spending on education.
+
+## Read the paper
+
+- [Full text (PDF)](/pdfs/papers/2019_QJE_Complementarities.pdf)
+- [Full text (Markdown)](/pdfs/papers/2019_QJE_Complementarities.pdf.md)
+- [Journal page](https://doi.org/10.1093/qje/qjz010)
+- [Accepted manuscript on Zenodo](https://zenodo.org/records/25603338)
+- [NBER Working Paper 24876](https://www.nber.org/papers/w24876)
+- [Data and code](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/data-archive/replicationData_QJE_Replication.zip)
+- [Trial registration (AEARCT-0000291)](https://www.socialscienceregistry.org/trials/291)
+
+## Cite
+
+Mbiti, I., Muralidharan, K., Romero, M., Schipper, Y., Manda, C., & Rajani, R. (2019). Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania. *The Quarterly Journal of Economics*, *134*(3), 1627–1673. <https://doi.org/10.1093/qje/qjz010>
+
+```bibtex
+@article{mbiti2019inputs,
+  title={Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania},
+  author={Mbiti, Isaac and Muralidharan, Karthik and Romero, Mauricio and Schipper, Youdi and Manda, Constantine and Rajani, Rakesh},
+  journal={The Quarterly Journal of Economics},
+  volume={134},
+  number={3},
+  pages={1627--1673},
+  year={2019},
+  doi={10.1093/qje/qjz010}
+}
+```
+
+[All research papers](/research.qmd)

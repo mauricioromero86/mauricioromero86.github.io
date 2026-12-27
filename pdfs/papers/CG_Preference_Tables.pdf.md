@@ -1,12 +1,12 @@
 ---
 title: "CG Preference Tables"
 document_type: "appendix"
-parent_paper: "The Incidence of Affirmative Action: Evidence from Quotas in Private Schools in India"
+parent_paper: "The Benefit Incidence of School Vouchers: Evidence from Private Schools in India"
 parent_pdf_url: "https://mauricio-romero.com/pdfs/papers/CG_RTE_Draft.pdf"
 pdf_url: "https://mauricio-romero.com/pdfs/papers/CG_Preference_Tables.pdf"
 canonical_url: "https://mauricio-romero.com/pdfs/papers/CG_Preference_Tables.pdf.md"
 source: pdfs/papers (non-primary document)
-note: "Online appendix/supplement to \"The Incidence of Affirmative Action: Evidence from Quotas in Private Schools in India\" (https://mauricio-romero.com/pdfs/papers/CG_RTE_Draft.pdf). Generated for LLMs."
+note: "Online appendix/supplement to \"The Benefit Incidence of School Vouchers: Evidence from Private Schools in India\" (https://mauricio-romero.com/pdfs/papers/CG_RTE_Draft.pdf). Generated for LLMs."
 ---
 
 ## F Tables and figures controlling for students' preferences F.1 Main tables

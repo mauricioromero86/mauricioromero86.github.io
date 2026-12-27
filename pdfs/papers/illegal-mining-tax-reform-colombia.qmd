@@ -1,6 +1,6 @@
 ---
 title: "Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia"
-description: "European Economic Review, 2021. Free full text, abstract, citation and links."
+description: "When Colombia reduced the share of mining revenue it returned to mining municipalities, illegal mining increased. European Economic Review, 2021."
 toc: false
 search: false
 include-in-header:

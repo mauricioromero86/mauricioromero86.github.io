@@ -4,6 +4,14 @@ description: "Undergraduate microeconomics at ITAM: general equilibrium, monopol
 toc: true
 toc-location: right
 toc-depth: 3
+aliases:
+  - /teaching/economia-iv-2019-1/
+  - /teaching/economia-iv-2019-2/
+  - /teaching/economia-iv-2020-1/
+  - /teaching/economia-iv-2021-1/
+  - /teaching/economia-iv-2022-1/
+  - /teaching/economia-iv-2023-2/
+  - /teaching/economia-iv-2025-2/
 ---
 
 [← All teaching](../teaching.html)
