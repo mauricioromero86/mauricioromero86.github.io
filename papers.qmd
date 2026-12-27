@@ -1,0 +1,106 @@
+---
+title: "Paper summaries"
+description: "Main findings from Mauricio Romero’s published papers in development, education, and public economics, with links to abstracts, full text and citations."
+toc: false
+search: false
+---
+
+The main point of each paper in a sentence or two. Each title links to a page with the abstract, the full text and the citation.
+
+### [Inputs, Incentives, and Complementarities in Education: Experimental Evidence from Tanzania](/pdfs/papers/school-grants-teacher-incentives-tanzania.qmd)
+
+Isaac Mbiti, Karthik Muralidharan, Mauricio Romero, Youdi Schipper, Constantine Manda and Rakesh Rajani · *Quarterly Journal of Economics*, 2019
+
+Randomized trial in 350 Tanzanian schools: grants alone did not raise test scores, but grants combined with teacher incentives did.
+
+### [Outsourcing Education: Experimental Evidence from Liberia](/pdfs/papers/outsourcing-schools-liberia.qmd)
+
+Mauricio Romero, Justin Sandefur and Wayne Aaron Sandholtz · *American Economic Review*, 2020
+
+Private management of 93 public schools in Liberia raised test scores by 0.18 standard deviations in a year, but some providers behaved in potentially harmful ways.
+
+### [Communal Property Rights and Deforestation](/pdfs/papers/communal-land-titling-deforestation-colombia.qmd)
+
+Mauricio Romero and Santiago Saavedra · *Journal of Development Studies*, 2021
+
+Communal land titling in Colombia reduced deforestation, especially in small communities, and also in nearby areas outside the titles.
+
+### [Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia](/pdfs/papers/illegal-mining-tax-reform-colombia.qmd)
+
+Santiago Saavedra and Mauricio Romero · *European Economic Review*, 2021
+
+When Colombia reduced the share of mining revenue it returned to mining municipalities, illegal mining increased.
+
+### [Direct vs indirect management training: Experimental evidence from schools in Mexico](/pdfs/papers/management-training-schools-mexico.qmd)
+
+Mauricio Romero, Juan Bedoya, Monica Yanez-Pagans, Marcela Silveyra and Rafael de Hoyos · *Journal of Development Economics*, 2022
+
+Randomized trial in 1,198 Mexican schools: direct management training improved how schools are run, but not student test scores.
+
+### [Cross-Age Tutoring: Experimental Evidence from Kenya](/pdfs/papers/cross-age-tutoring-kenya.qmd)
+
+Mauricio Romero, Lisa Chen and Noriko Magari · *Economic Development and Cultural Change*, 2022
+
+Randomized trial in Kenya: math tutoring by older students had a small positive effect on younger students’ math scores. English tutoring did not raise English scores.
+
+### [Beyond Short-term Learning Gains: The Impact of Outsourcing Schools in Liberia after Three Years](/pdfs/papers/outsourcing-schools-liberia-three-years.qmd)
+
+Mauricio Romero and Justin Sandefur · *Economic Journal*, 2022
+
+Three years after Liberia outsourced 93 public schools, learning was 0.2 standard deviations higher and corporal punishment lower, but dropout was higher.
+
+### [Designing Effective Teacher Performance Pay Programs: Experimental Evidence from Tanzania](/pdfs/papers/teacher-performance-pay-tanzania.qmd)
+
+Isaac Mbiti, Mauricio Romero and Youdi Schipper · *Economic Journal*, 2023
+
+Field experiment in Tanzania: two teacher performance pay systems both raised test scores, and the simpler one was more cost-effective.
+
+### [Learning losses during the COVID-19 pandemic: Evidence from Mexico](/pdfs/papers/learning-losses-covid-mexico.qmd)
+
+Enrique Alasino, María José Ramírez, Mauricio Romero, Norbert Schady and David Uribe · *Economics of Education Review*, 2024
+
+Students in Guanajuato, Mexico, scored 0.2 to 0.3 standard deviations lower after COVID-19 school closures and made up 60% of the loss by June 2023.
+
+### [The Effect of School Grants on Test Scores: Experimental Evidence from Mexico](/pdfs/papers/school-grants-test-scores-mexico.qmd)
+
+Mauricio Romero, Juan Bedoya, Monica Yanez-Pagans, Marcela Silveyra and Rafael de Hoyos · *Economica*, 2024
+
+Randomized trial in 200 public primary schools in Puebla, Mexico: cash grants to schools had no impact on student test scores.
+
+### [Factorial Designs, Model Selection, and (Incorrect) Inference in Randomized Experiments](/pdfs/papers/factorial-designs-randomized-experiments.qmd)
+
+Karthik Muralidharan, Mauricio Romero and Kaspar Wüthrich · *Review of Economics and Statistics*, 2025
+
+Of 27 factorial experiments in top journals, 19 ignored interactions. Including them, over half of their results lose significance.
+
+### [The Productivity of Public and Private Preschools (and Schools): Evidence from India](/pdfs/papers/public-private-preschools-india.qmd)
+
+Petter Berg, Mauricio Romero and Abhijeet Singh · *Economic Journal*, 2026
+
+In Tamil Nadu, India, children learn more in private preschools than in public ones, but private primary schools show no such advantage.
+
+### [COVID-19 Learning Loss and Recovery: Panel Data Evidence from India](/pdfs/papers/covid-learning-loss-recovery-india.qmd)
+
+Abhijeet Singh, Mauricio Romero and Karthik Muralidharan · *Journal of Human Resources*, 2026
+
+Children in rural Tamil Nadu had large learning losses after COVID-19 school closures, and made up two-thirds within six months of reopening.
+
+### [Preventing School Dropout at Scale: Experimental Evidence from Guatemala](/pdfs/papers/preventing-school-dropout-guatemala.qmd)
+
+Melissa Adelman, Francisco Haimovich, Mauricio Romero and Emmanuel Vazquez · Forthcoming, *Journal of Labor Economics*
+
+A low-cost program in Guatemala cut dropout between primary and secondary school by 1.2 percentage points, but the effect faded after two years.
+
+### [The Benefit Incidence of School Vouchers: Evidence from Private Schools in India](/pdfs/papers/school-vouchers-private-schools-india.qmd)
+
+Mauricio Romero and Abhijeet Singh · Accepted, *Review of Economic Studies*
+
+India reserves 25% of private school places for disadvantaged groups, but the benefits go disproportionately to better-off households.
+
+### [How to make replication the norm](/pdfs/papers/how-to-make-replication-the-norm.qmd)
+
+Paul Gertler, Sebastian Galiani and Mauricio Romero · *Nature*, 2018
+
+The publishing system builds in resistance to replication. The authors surveyed economics journals to find out how to fix it.
+
+[All research papers, including working papers](/research.qmd)

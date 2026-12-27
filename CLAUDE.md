@@ -133,7 +133,7 @@ python tools/gen-research-jsonld.py   # regenerate _includes/research-jsonld.htm
   marked Dropbox-ignored (`Set-Content -Path .quarto -Stream com.dropbox.ignored -Value 1`).
   Keep them ignored; if a render exits 1 only on a `_freeze`/temp `remove (os error 32)`, the
   HTML still built — re-run after the ignore propagates.
-- **Render scope:** `_quarto.yml` has an explicit `project: render:` list (`index`, `research`, `teaching`, `data-code`, `cdmx`, `courses/*.qmd`, `pdfs/papers/*.qmd`, `404`).
+- **Render scope:** `_quarto.yml` has an explicit `project: render:` list (`index`, `research`, `papers`, `teaching`, `data-code`, `cdmx`, `courses/*.qmd`, `pdfs/papers/*.qmd`, `404`).
   Without it Quarto walks the whole tree (incl. `public_html/`) and tries to execute
   teaching `.qmd` files. Do not remove the render list.
   Paper pages (`pdfs/papers/<slug>.qmd`: abstract, citation, `citation_*` tags) must stay in the
@@ -141,6 +141,8 @@ python tools/gen-research-jsonld.py   # regenerate _includes/research-jsonld.htm
   abstract changes, update its page too. They are deliberately not linked from `research.qmd` and are
   left out of the site search (`search: false`): Mauricio wants them for crawlers and LLMs, not
   visitors. The sitemap, `llms.txt` and the research JSON-LD point to them. Do not add hidden links.
+  One visible route exists: the footer link "Paper summaries" opens `papers.qmd`, which lists every
+  paper page with its main finding. When you add a paper page, add it to `papers.qmd` too.
 
 PDF compression (target: get repo under ~1 GB for GitHub Pages):
 ```powershell

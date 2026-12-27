@@ -21,6 +21,7 @@ project:
   render:
     - index.qmd
     - research.qmd
+    - papers.qmd
     - teaching.qmd
     - data-code.qmd
     - cdmx.qmd
@@ -42,7 +43,7 @@ website:
   favicon: img/favicon.png
   page-footer:
     left: "© 2026 Mauricio Romero"
-    right: "Built with [Quarto](https://quarto.org) · [source](https://github.com/mauricioromero86)"
+    right: "[Paper summaries](/papers.html) · Built with [Quarto](https://quarto.org) · [source](https://github.com/mauricioromero86)"
   navbar:
     title: "Mauricio Romero"
     right:

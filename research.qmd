@@ -1,7 +1,7 @@
 ---
 title: "Research"
 description: "Publications and working papers by Mauricio Romero in development, education, and public economics."
-date-modified: 2026-12-24
+date-modified: 2026-12-27
 include-in-header: _includes/research-jsonld.html
 toc: true
 toc-location: right
@@ -154,7 +154,7 @@ with Lisa Chen and Noriko Magari · **Economic Development and Cultural Change**
 [Final Manuscript](/pdfs/papers/DraftYr2.pdf) · [Data and code](https://doi.org/10.7910/DVN/IGZJ2J) · [Markdown](/pdfs/papers/DraftYr2.pdf.md)
 
 ::: {#abs-6 .collapse .paper-panel}
-Interventions that tailor teaching to students' learning levels are among the most effective for improving learning, but teachers often lack the time to provide personalized instruction. Cross-age tutoring—in which older students tutor younger ones—is a low-cost alternative. We present results from a randomized controlled trial in more than 180 schools in Kenya (roughly 15,000 tutees and 15,000 tutors), in which schools were randomly assigned to implement a daily tutoring program in either English or mathematics. Math tutoring (relative to English tutoring) raised math test scores by 0.063σ (p = 0.068), with the largest effects for students in the middle of the ability distribution (0.13σ for the third quintile); English tutoring had no detectable effect on English scores. We find no evidence of effects—positive or negative—on the tutors themselves.
+Tailoring teaching to students’ learning levels can improve learning outcomes in low-income countries. Cross-age tutoring, where older students tutor younger students, is a potential alternative for providing personalized instruction to younger students, though it comes at the cost of the older students’ time. We present results from a large experiment in Kenya in which schools were randomly assigned to implement either an English or a math tutoring program. Students in grades 3–7 tutored students in grades 1 and 2 and preschool. Math tutoring relative to English tutoring had a small positive effect (.063σ; p-value of .068) on math test scores. These results do not hold for English tutoring: relative to math tutoring, it had no positive effect on English test scores (we can rule out an effect greater than .074σ with 95% confidence). There is heterogeneity by students’ baseline learning levels: the effect was largest for students in the middle of the ability distribution (.13σ for students in the third quintile; p-value of .042), while the effect was close to zero for students with either very low or very high baseline learning levels. We do not find any effect (positive or negative) on tutors.
 :::
 
 ::: {#bib-6 .collapse .paper-panel}
