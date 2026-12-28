@@ -89,7 +89,7 @@ Outsourcing the management of ninety-three randomly-selected government primary 
 - [Accepted manuscript on Zenodo](https://zenodo.org/records/25603393)
 - [Data and code](https://doi.org/10.7910/DVN/5OPIYU)
 - [Replication package](https://zenodo.org/record/5579799)
-- [Trial registration (AEARCT-0001501)](https://www.socialscienceregistry.org/trials/1501)
+- [Trial registration (AEARCTR-0001501)](https://www.socialscienceregistry.org/trials/1501)
 
 ## Cite
 

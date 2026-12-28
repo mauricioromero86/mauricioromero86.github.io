@@ -109,7 +109,7 @@ We present results from a large-scale randomized experiment across 350 schools i
 - [Accepted manuscript on Zenodo](https://zenodo.org/records/25603338)
 - [NBER Working Paper 24876](https://www.nber.org/papers/w24876)
 - [Data and code](https://github.com/mauricioromero86/mauricioromero86.github.io/releases/download/data-archive/replicationData_QJE_Replication.zip)
-- [Trial registration (AEARCT-0000291)](https://www.socialscienceregistry.org/trials/291)
+- [Trial registration (AEARCTR-0000291)](https://www.socialscienceregistry.org/trials/291)
 
 ## Cite
 

@@ -93,7 +93,7 @@ In 2016, the Liberian government delegated management of 93 randomly selected pu
 - [Journal page](https://doi.org/10.1257/aer.20181478)
 - [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603339)
 - [Data and code](https://doi.org/10.7910/DVN/5OPIYU)
-- [Trial registration (AEARCT-0001501)](https://www.socialscienceregistry.org/trials/1501)
+- [Trial registration (AEARCTR-0001501)](https://www.socialscienceregistry.org/trials/1501)
 
 ## Cite
 

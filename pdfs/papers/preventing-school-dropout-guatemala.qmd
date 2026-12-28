@@ -93,7 +93,7 @@ We evaluate a randomized dropout prevention program across 4,000 schools in Guat
 - [Full text (Markdown)](/pdfs/papers/ENTRE___GUATE.pdf.md)
 - [Journal page](https://doi.org/10.1086/739022)
 - [Code](https://doi.org/10.7910/DVN/WHPHER)
-- [Trial registration (AEARCT-0004091)](https://www.socialscienceregistry.org/trials/4091)
+- [Trial registration (AEARCTR-0004091)](https://www.socialscienceregistry.org/trials/4091)
 
 ## Cite
 
