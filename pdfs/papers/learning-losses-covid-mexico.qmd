@@ -98,6 +98,7 @@ This paper presents evidence of large learning losses and partial recovery in Gu
 
 - [Full text (PDF)](/pdfs/papers/GTO_Learning_Loss.pdf)
 - [Full text (Markdown)](/pdfs/papers/GTO_Learning_Loss.pdf.md)
+- [Versión en español](/es/perdidas-aprendizaje-covid-mexico.qmd) (AI translation)
 - [Journal page](https://doi.org/10.1016/j.econedurev.2023.102492)
 - [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603431)
 

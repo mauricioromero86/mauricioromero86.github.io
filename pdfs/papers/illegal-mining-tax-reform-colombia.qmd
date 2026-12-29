@@ -83,6 +83,7 @@ Achieving a fair distribution of resources is one of the goals of fiscal policy.
 
 - [Full text (PDF)](/pdfs/papers/1-s2.0-S0014292121001768-main.pdf)
 - [Full text (Markdown)](/pdfs/papers/1-s2.0-S0014292121001768-main.pdf.md)
+- [Versión en español](/es/mineria-ilegal-regalias-colombia.qmd) (AI translation)
 - [Journal page](https://doi.org/10.1016/j.euroecorev.2021.103843)
 - [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25607550)
 - [Data and code](https://doi.org/10.7910/DVN/NML0MG)

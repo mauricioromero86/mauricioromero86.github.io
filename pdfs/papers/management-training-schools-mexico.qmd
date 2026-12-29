@@ -98,6 +98,7 @@ We use a large-scale randomized experiment (across 1,198 public primary schools 
 
 - [Full text (PDF)](/pdfs/papers/PEC_Management_004.pdf)
 - [Full text (Markdown)](/pdfs/papers/PEC_Management_004.pdf.md)
+- [Versión en español](/es/capacitacion-directores-escuelas-mexico.qmd) (AI translation)
 - [Journal page](https://doi.org/10.1016/j.jdeveco.2021.102779)
 - [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603366)
 - [arXiv 2612.42747](https://arxiv.org/abs/2612.42747)
