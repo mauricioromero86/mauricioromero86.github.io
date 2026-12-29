@@ -1,0 +1,119 @@
+---
+title: "Prevención del abandono escolar a gran escala: evidencia experimental de Guatemala"
+description: "Versión completa en español del artículo publicado en Journal of Labor Economics (2025). Traducción por inteligencia artificial, sin revisión de los autores."
+lang: es
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/prevencion-abandono-escolar-guatemala.html">
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/preventing-school-dropout-guatemala.html">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "@id": "https://mauricio-romero.com/es/prevencion-abandono-escolar-guatemala.html",
+       "url": "https://mauricio-romero.com/es/prevencion-abandono-escolar-guatemala.html",
+       "name": "Prevención del abandono escolar a gran escala: evidencia experimental de Guatemala",
+       "description": "Versión completa en español del artículo publicado en Journal of Labor Economics (2025). Traducción por inteligencia artificial, sin revisión de los autores.",
+       "inLanguage": "es",
+       "mainEntity": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.1086/739022",
+        "headline": "Preventing School Dropout at Scale: Experimental Evidence from Guatemala",
+        "inLanguage": "en",
+        "author": [
+         {
+          "@type": "Person",
+          "name": "Melissa Adelman"
+         },
+         {
+          "@type": "Person",
+          "name": "Francisco Haimovich"
+         },
+         {
+          "@type": "Person",
+          "name": "Mauricio Romero",
+          "@id": "https://mauricio-romero.com/#person",
+          "sameAs": "https://orcid.org/0000-0003-4652-593X"
+         },
+         {
+          "@type": "Person",
+          "name": "Emmanuel Vazquez"
+         }
+        ],
+        "datePublished": "2025-10-08",
+        "isPartOf": {
+         "@type": "Periodical",
+         "name": "Journal of Labor Economics",
+         "issn": [
+          "0734-306X",
+          "1537-5307"
+         ]
+        },
+        "url": "https://mauricio-romero.com/pdfs/papers/preventing-school-dropout-guatemala.html",
+        "workTranslation": {
+         "@type": "CreativeWork",
+         "name": "Prevención del abandono escolar a gran escala: evidencia experimental de Guatemala",
+         "inLanguage": "es",
+         "creditText": "Traducción por inteligencia artificial, sin revisión de los autores",
+         "encoding": [
+          {
+           "@type": "MediaObject",
+           "encodingFormat": "application/pdf",
+           "contentUrl": "https://mauricio-romero.com/pdfs/papers/prevencion-abandono-escolar-guatemala.pdf"
+          },
+          {
+           "@type": "MediaObject",
+           "encodingFormat": "text/markdown",
+           "contentUrl": "https://mauricio-romero.com/pdfs/papers/prevencion-abandono-escolar-guatemala.pdf.md"
+          }
+         ]
+        }
+       }
+      }
+      </script>
+---
+
+Melissa Adelman, Francisco Haimovich, **Mauricio Romero** y Emmanuel Vazquez
+
+*Journal of Labor Economics*, 2025. Título original: [Preventing School Dropout at Scale: Experimental Evidence from Guatemala](/pdfs/papers/preventing-school-dropout-guatemala.qmd)
+
+::: {.callout-important title="TRADUCCIÓN POR INTELIGENCIA ARTIFICIAL · SIN REVISIÓN DE LOS AUTORES"}
+Esta traducción del original en inglés se generó y se verificó únicamente con modelos de inteligencia artificial: Claude Opus 5.6 y Claude Fable 5.2 (Anthropic) y GPT-6.2 Sol y GPT-6.3 Astra (OpenAI), el 29 de diciembre de 2026. Ningún autor la redactó ni la revisó, y puede contener errores. En caso de discrepancia, prevalece el original en inglés.
+
+**Cite el original en inglés:** Melissa Adelman, Francisco Haimovich, Mauricio Romero y Emmanuel Vazquez (2025). Preventing school dropout at scale: Experimental evidence from Guatemala. *Journal of Labor Economics*. <https://doi.org/10.1086/739022>
+
+Informe errores en mtromero@itam.mx.
+:::
+
+## Leer el artículo en español
+
+- [Texto completo (PDF)](/pdfs/papers/prevencion-abandono-escolar-guatemala.pdf)
+- [Texto completo (Markdown)](/pdfs/papers/prevencion-abandono-escolar-guatemala.pdf.md)
+
+## Original en inglés
+
+- [Página del artículo](/pdfs/papers/preventing-school-dropout-guatemala.qmd)
+- [Página de la revista](https://doi.org/10.1086/739022)
+
+## Resumen
+
+Evaluamos un programa aleatorizado de prevención del abandono escolar en 4,000 escuelas de Guatemala, donde el 30% de los niños abandona la escuela en la transición de primaria a secundaria. Las escuelas se asignaron a recibir un manual de orientación y una capacitación, a recibir el manual, la capacitación y una lista de estudiantes en alto riesgo, a recibir el manual, la capacitación, la lista y empujones conductuales (nudges) o a formar parte del grupo de control. Todos los tratamientos redujeron el abandono escolar en la transición de primaria a secundaria en 1.2 puntos porcentuales a partir de una tasa inicial del 34%, pero los efectos se desvanecieron después de dos años (es decir, no hay diferencia en la probabilidad de estar inscrito en secundaria después del primer año). Aun así, el programa aumentó los años de escolaridad en 0.012, y su bajo costo (USD 2–3 por estudiante) y su implementación exitosa a gran escala lo convierten en una estrategia prometedora y costo-efectiva para aumentar la escolaridad en contextos con recursos limitados.
+
+## Cómo citar
+
+Cite el artículo original en inglés:
+
+Adelman, M., Haimovich, F., Romero, M., & Vazquez, E. (2025). Preventing School Dropout at Scale: Experimental Evidence from Guatemala. *Journal of Labor Economics*. Publicado en línea el 8 de octubre de 2025. <https://doi.org/10.1086/739022>
+
+```bibtex
+@article{adelman2025preventing,
+  title={Preventing School Dropout at Scale: Experimental Evidence from Guatemala},
+  author={Adelman, Melissa and Haimovich, Francisco and Romero, Mauricio and Vazquez, Emmanuel},
+  journal={Journal of Labor Economics},
+  note={Published online 8 October 2025},
+  year={2025},
+  doi={10.1086/739022}
+}
+```

@@ -5,6 +5,8 @@ toc: false
 search: false
 include-in-header:
   - text: |
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/preventing-school-dropout-guatemala.html">
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/prevencion-abandono-escolar-guatemala.html">
       <meta name="citation_title" content="Preventing School Dropout at Scale: Experimental Evidence from Guatemala">
       <meta name="citation_author" content="Adelman, Melissa">
       <meta name="citation_author" content="Haimovich, Francisco">

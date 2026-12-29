@@ -5,6 +5,8 @@ toc: false
 search: false
 include-in-header:
   - text: |
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/school-grants-test-scores-mexico.html">
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/apoyos-financieros-escuelas-mexico.html">
       <meta name="citation_title" content="The Effect of School Grants on Test Scores: Experimental Evidence from Mexico">
       <meta name="citation_author" content="Romero, Mauricio">
       <meta name="citation_author" content="Bedoya, Juan">
