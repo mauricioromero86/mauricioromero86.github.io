@@ -93,6 +93,7 @@ We evaluate a randomized dropout prevention program across 4,000 schools in Guat
 
 - [Full text (PDF, accepted manuscript)](/pdfs/papers/ENTRE___GUATE.pdf)
 - [Full text (Markdown)](/pdfs/papers/ENTRE___GUATE.pdf.md)
+- [Versión en español](/es/prevencion-abandono-escolar-guatemala.qmd) (AI translation)
 - [Journal page](https://doi.org/10.1086/739022)
 - [Code](https://doi.org/10.7910/DVN/WHPHER)
 - [Trial registration (AEARCTR-0004091)](https://www.socialscienceregistry.org/trials/4091)

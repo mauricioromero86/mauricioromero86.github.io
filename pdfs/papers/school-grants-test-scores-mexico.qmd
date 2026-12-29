@@ -102,6 +102,7 @@ We use a randomized experiment (across 200 public primary schools in Puebla, Mex
 
 - [Full text (PDF)](/pdfs/papers/Grants_Test_Scores_Mexico.pdf)
 - [Full text (Markdown)](/pdfs/papers/Grants_Test_Scores_Mexico.pdf.md)
+- [Versión en español](/es/apoyos-financieros-escuelas-mexico.qmd) (AI translation)
 - [Journal page](https://doi.org/10.1111/ecca.12523)
 
 ## Cite

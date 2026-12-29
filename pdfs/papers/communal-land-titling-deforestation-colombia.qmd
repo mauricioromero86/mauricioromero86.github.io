@@ -87,6 +87,7 @@ Almost a third of the world's forest area is communally managed. In principle, t
 
 - [Full text (PDF)](/pdfs/papers/RomeroSaavedra_CommunalLands.pdf)
 - [Full text (Markdown)](/pdfs/papers/RomeroSaavedra_CommunalLands.pdf.md)
+- [Versión en español](/es/titulacion-colectiva-deforestacion-colombia.qmd) (AI translation)
 - [Journal page](https://doi.org/10.1080/00220388.2020.1817394)
 - [Accepted manuscript on Zenodo](https://doi.org/10.5281/zenodo.25603337)
 - [Data and code](https://doi.org/10.7910/DVN/YMWIAR)
