@@ -5,6 +5,8 @@ toc: false
 search: false
 include-in-header:
   - text: |
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/management-training-schools-mexico.html">
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/capacitacion-directores-escuelas-mexico.html">
       <meta name="citation_title" content="Direct vs indirect management training: Experimental evidence from schools in Mexico">
       <meta name="citation_author" content="Romero, Mauricio">
       <meta name="citation_author" content="Bedoya, Juan">

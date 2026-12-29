@@ -27,6 +27,7 @@ project:
     - cdmx.qmd
     - courses/*.qmd
     - pdfs/papers/*.qmd
+    - es/*.qmd
     - 404.qmd
 
 website:

@@ -5,6 +5,8 @@ toc: false
 search: false
 include-in-header:
   - text: |
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/learning-losses-covid-mexico.html">
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/perdidas-aprendizaje-covid-mexico.html">
       <meta name="citation_title" content="Learning losses during the COVID-19 pandemic: Evidence from Mexico">
       <meta name="citation_author" content="Alasino, Enrique">
       <meta name="citation_author" content="Ramírez, María José">

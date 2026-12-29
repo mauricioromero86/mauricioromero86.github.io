@@ -1,0 +1,123 @@
+---
+title: "Pérdidas de aprendizaje durante la pandemia de COVID-19: evidencia de México"
+description: "Versión completa en español del artículo publicado en Economics of Education Review (2024). Traducción por inteligencia artificial, sin revisión de los autores."
+lang: es
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/perdidas-aprendizaje-covid-mexico.html">
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/learning-losses-covid-mexico.html">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "@id": "https://mauricio-romero.com/es/perdidas-aprendizaje-covid-mexico.html",
+       "url": "https://mauricio-romero.com/es/perdidas-aprendizaje-covid-mexico.html",
+       "name": "Pérdidas de aprendizaje durante la pandemia de COVID-19: evidencia de México",
+       "description": "Versión completa en español del artículo publicado en Economics of Education Review (2024). Traducción por inteligencia artificial, sin revisión de los autores.",
+       "inLanguage": "es",
+       "mainEntity": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.1016/j.econedurev.2023.102492",
+        "headline": "Learning losses during the COVID-19 pandemic: Evidence from Mexico",
+        "inLanguage": "en",
+        "author": [
+         {
+          "@type": "Person",
+          "name": "Enrique Alasino"
+         },
+         {
+          "@type": "Person",
+          "name": "María José Ramírez"
+         },
+         {
+          "@type": "Person",
+          "name": "Mauricio Romero",
+          "@id": "https://mauricio-romero.com/#person",
+          "sameAs": "https://orcid.org/0000-0003-4652-593X"
+         },
+         {
+          "@type": "Person",
+          "name": "Norbert Schady"
+         },
+         {
+          "@type": "Person",
+          "name": "David Uribe"
+         }
+        ],
+        "datePublished": "2024-02",
+        "isPartOf": {
+         "@type": "Periodical",
+         "name": "Economics of Education Review",
+         "issn": [
+          "0272-7757"
+         ]
+        },
+        "url": "https://mauricio-romero.com/pdfs/papers/learning-losses-covid-mexico.html",
+        "workTranslation": {
+         "@type": "CreativeWork",
+         "name": "Pérdidas de aprendizaje durante la pandemia de COVID-19: evidencia de México",
+         "inLanguage": "es",
+         "creditText": "Traducción por inteligencia artificial, sin revisión de los autores",
+         "encoding": [
+          {
+           "@type": "MediaObject",
+           "encodingFormat": "application/pdf",
+           "contentUrl": "https://mauricio-romero.com/pdfs/papers/perdidas-aprendizaje-covid-mexico.pdf"
+          },
+          {
+           "@type": "MediaObject",
+           "encodingFormat": "text/markdown",
+           "contentUrl": "https://mauricio-romero.com/pdfs/papers/perdidas-aprendizaje-covid-mexico.pdf.md"
+          }
+         ]
+        }
+       }
+      }
+      </script>
+---
+
+Enrique Alasino, María José Ramírez, **Mauricio Romero**, Norbert Schady y David Uribe
+
+*Economics of Education Review*, 2024. Título original: [Learning losses during the COVID-19 pandemic: Evidence from Mexico](/pdfs/papers/learning-losses-covid-mexico.qmd)
+
+::: {.callout-important title="TRADUCCIÓN POR INTELIGENCIA ARTIFICIAL · SIN REVISIÓN DE LOS AUTORES"}
+Esta traducción del original en inglés se generó y se verificó únicamente con modelos de inteligencia artificial: Claude Opus 5.6 y Claude Fable 5.2 (Anthropic) y GPT-6.2 Sol y GPT-6.3 Astra (OpenAI), el 29 de diciembre de 2026. Ningún autor la redactó ni la revisó, y puede contener errores. En caso de discrepancia, prevalece el original en inglés.
+
+**Cite el original en inglés:** Enrique Alasino, María José Ramírez, Mauricio Romero, Norbert Schady y David Uribe (2024). Learning losses during the COVID-19 pandemic: Evidence from Mexico. *Economics of Education Review*, 98, 102492. <https://doi.org/10.1016/j.econedurev.2023.102492>
+
+Informe errores en mtromero@itam.mx.
+:::
+
+## Leer el artículo en español
+
+- [Texto completo (PDF)](/pdfs/papers/perdidas-aprendizaje-covid-mexico.pdf)
+- [Texto completo (Markdown)](/pdfs/papers/perdidas-aprendizaje-covid-mexico.pdf.md)
+
+## Original en inglés
+
+- [Página del artículo](/pdfs/papers/learning-losses-covid-mexico.qmd)
+- [Página de la revista](https://doi.org/10.1016/j.econedurev.2023.102492)
+
+## Resumen
+
+Este artículo presenta evidencia de grandes pérdidas de aprendizaje y de una recuperación parcial en Guanajuato, México, durante y después de los cierres de escuelas relacionados con la pandemia de COVID-19. Las pérdidas de aprendizaje se estimaron con datos administrativos de los registros de matrícula y mediante la comparación de los resultados de una prueba estandarizada censal aplicada a aproximadamente 20,000 estudiantes de 5.º y 6.º grado en las siguientes fechas: a) marzo de 2020 (unas semanas antes del cierre de las escuelas); b) noviembre de 2021 (2 meses después de la reapertura de las escuelas); y c) junio de 2023 (21 meses después de la reapertura de las escuelas y más de tres años después del inicio de la pandemia). En promedio, después de la reapertura de las escuelas el desempeño de los estudiantes en español y matemáticas fue entre 0.2 y 0.3 desviaciones estándar menor, lo que equivale a entre 0.66 y 0.87 años de escolaridad en español y entre 0.87 y 1.05 años de escolaridad en matemáticas. Para junio de 2023, los estudiantes habían logrado recuperar \~60% de la pérdida de aprendizaje acumulada durante los cierres de escuelas, pero sus puntajes seguían 0.08–0.11 desviaciones estándar por debajo de sus niveles previos a la pandemia (lo que equivale a 0.23–0.36 años de escolaridad).
+
+## Cómo citar
+
+Cite el artículo original en inglés:
+
+Alasino, E., Ramírez, M. J., Romero, M., Schady, N., & Uribe, D. (2024). Learning losses during the COVID-19 pandemic: Evidence from Mexico. *Economics of Education Review*, *98*, 102492. <https://doi.org/10.1016/j.econedurev.2023.102492>
+
+```bibtex
+@article{alasino2024learning,
+  title={Learning losses during the COVID-19 pandemic: Evidence from Mexico},
+  author={Alasino, Enrique and Ramírez, María José and Romero, Mauricio and Schady, Norbert and Uribe, David},
+  journal={Economics of Education Review},
+  volume={98},
+  pages={102492},
+  year={2024},
+  doi={10.1016/j.econedurev.2023.102492}
+}
+```

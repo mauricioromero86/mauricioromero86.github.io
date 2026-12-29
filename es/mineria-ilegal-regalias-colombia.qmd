@@ -1,0 +1,111 @@
+---
+title: "Incentivos locales y evasión tributaria nacional: la respuesta de la minería ilegal a una reforma tributaria en Colombia"
+description: "Versión completa en español del artículo publicado en European Economic Review (2021). Traducción por inteligencia artificial, sin revisión de los autores."
+lang: es
+toc: false
+search: false
+include-in-header:
+  - text: |
+      <link rel="alternate" hreflang="es" href="https://mauricio-romero.com/es/mineria-ilegal-regalias-colombia.html">
+      <link rel="alternate" hreflang="en" href="https://mauricio-romero.com/pdfs/papers/illegal-mining-tax-reform-colombia.html">
+      <script type="application/ld+json">
+      {
+       "@context": "https://schema.org",
+       "@type": "WebPage",
+       "@id": "https://mauricio-romero.com/es/mineria-ilegal-regalias-colombia.html",
+       "url": "https://mauricio-romero.com/es/mineria-ilegal-regalias-colombia.html",
+       "name": "Incentivos locales y evasión tributaria nacional: la respuesta de la minería ilegal a una reforma tributaria en Colombia",
+       "description": "Versión completa en español del artículo publicado en European Economic Review (2021). Traducción por inteligencia artificial, sin revisión de los autores.",
+       "inLanguage": "es",
+       "mainEntity": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.1016/j.euroecorev.2021.103843",
+        "headline": "Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia",
+        "inLanguage": "en",
+        "author": [
+         {
+          "@type": "Person",
+          "name": "Santiago Saavedra"
+         },
+         {
+          "@type": "Person",
+          "name": "Mauricio Romero",
+          "@id": "https://mauricio-romero.com/#person",
+          "sameAs": "https://orcid.org/0000-0003-4652-593X"
+         }
+        ],
+        "datePublished": "2021-09",
+        "isPartOf": {
+         "@type": "Periodical",
+         "name": "European Economic Review",
+         "issn": [
+          "0014-2921"
+         ]
+        },
+        "url": "https://mauricio-romero.com/pdfs/papers/illegal-mining-tax-reform-colombia.html",
+        "workTranslation": {
+         "@type": "CreativeWork",
+         "name": "Incentivos locales y evasión tributaria nacional: la respuesta de la minería ilegal a una reforma tributaria en Colombia",
+         "inLanguage": "es",
+         "creditText": "Traducción por inteligencia artificial, sin revisión de los autores",
+         "encoding": [
+          {
+           "@type": "MediaObject",
+           "encodingFormat": "application/pdf",
+           "contentUrl": "https://mauricio-romero.com/pdfs/papers/mineria-ilegal-regalias-colombia.pdf"
+          },
+          {
+           "@type": "MediaObject",
+           "encodingFormat": "text/markdown",
+           "contentUrl": "https://mauricio-romero.com/pdfs/papers/mineria-ilegal-regalias-colombia.pdf.md"
+          }
+         ]
+        }
+       }
+      }
+      </script>
+---
+
+Santiago Saavedra y **Mauricio Romero**
+
+*European Economic Review*, 2021. Título original: [Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia](/pdfs/papers/illegal-mining-tax-reform-colombia.qmd)
+
+::: {.callout-important title="TRADUCCIÓN POR INTELIGENCIA ARTIFICIAL · SIN REVISIÓN DE LOS AUTORES"}
+Esta traducción del original en inglés se generó y se verificó únicamente con modelos de inteligencia artificial: Claude Opus 5.6 y Claude Fable 5.2 (Anthropic) y GPT-6.2 Sol y GPT-6.3 Astra (OpenAI), el 29 de diciembre de 2026. Ningún autor la redactó ni la revisó, y puede contener errores. En caso de discrepancia, prevalece el original en inglés.
+
+**Cite el original en inglés:** Santiago Saavedra y Mauricio Romero (2021). Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia. *European Economic Review*, 138, 103843. <https://doi.org/10.1016/j.euroecorev.2021.103843>
+
+Informe errores en mtromero@itam.mx.
+:::
+
+## Leer el artículo en español
+
+- [Texto completo (PDF)](/pdfs/papers/mineria-ilegal-regalias-colombia.pdf)
+- [Texto completo (Markdown)](/pdfs/papers/mineria-ilegal-regalias-colombia.pdf.md)
+
+## Original en inglés
+
+- [Página del artículo](/pdfs/papers/illegal-mining-tax-reform-colombia.qmd)
+- [Página de la revista](https://doi.org/10.1016/j.euroecorev.2021.103843)
+
+## Resumen
+
+Lograr una distribución justa de los recursos es uno de los objetivos de la política fiscal. Con este fin, los gobiernos suelen transferir recursos tributarios de zonas más ricas a zonas más marginadas. En el contexto de la minería en Colombia, estudiamos si unas transferencias menores a la localidad donde se realiza la actividad económica gravada debilitan los incentivos de las autoridades locales para frenar la evasión tributaria. El uso de predicciones de aprendizaje automático a partir de imágenes satelitales para identificar minas nos permite superar el reto de medir la evasión. Mediante estrategias de diferencias en diferencias, encontramos que reducir la proporción del recaudo que se transfiere de vuelta a los municipios mineros lleva a un aumento de la minería ilegal. Este resultado pone de relieve las dificultades inherentes a una redistribución adecuada del recaudo tributario.
+
+## Cómo citar
+
+Cite el artículo original en inglés:
+
+Saavedra, S., & Romero, M. (2021). Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia. *European Economic Review*, *138*, 103843. <https://doi.org/10.1016/j.euroecorev.2021.103843>
+
+```bibtex
+@article{saavedra2021local,
+  title={Local incentives and national tax evasion: The response of illegal mining to a tax reform in Colombia},
+  author={Saavedra, Santiago and Romero, Mauricio},
+  journal={European Economic Review},
+  volume={138},
+  pages={103843},
+  year={2021},
+  doi={10.1016/j.euroecorev.2021.103843}
+}
+```
