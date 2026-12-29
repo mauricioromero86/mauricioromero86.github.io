@@ -95,6 +95,7 @@ Factorial designs are widely used to study multiple treatments in one experiment
 - [Online appendix (PDF)](/pdfs/papers/Appendix_crosscuts.pdf)
 - [NBER Working Paper 26562](https://www.nber.org/papers/w26562)
 - [Data and code](https://doi.org/10.7910/DVN/XG6U9H)
+- [Online app for 2×2 factorial designs](https://mtromero.shinyapps.io/elliott/)
 
 ## Cite
 

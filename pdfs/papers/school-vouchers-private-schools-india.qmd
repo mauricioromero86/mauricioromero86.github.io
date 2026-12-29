@@ -76,6 +76,7 @@ The incidence of redistributive policies is central to whether they meet their s
 - [Full text (PDF, October 2026 version)](/pdfs/papers/CG_RTE_Draft.pdf)
 - [Full text (Markdown)](/pdfs/papers/CG_RTE_Draft.pdf.md)
 - [RISE working paper](https://riseprogramme.org/publications/incidence-affirmative-action-evidence-quotas-private-schools-india)
+- [Replication package](https://doi.org/10.5281/zenodo.24510364)
 - [Trial registration (AEARCTR-0010428)](https://www.socialscienceregistry.org/trials/10428)
 
 ## Cite
